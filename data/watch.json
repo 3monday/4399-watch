@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "started_at": "2026-11-30 11:01:45",
+ "started_at": "2026-11-30 11:05:08",
  "boards": {
   "new": 177,
   "hot": 300,
@@ -428,11 +428,11 @@
    "game": "三角洲红皮抽奖模拟器-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/428142_logo2_2ef5.jpg",
-   "download": 39404,
+   "download": 39414,
    "subscribe": 0,
    "star": 7.5,
    "comment_count": 27,
-   "fastplay_hot": 38844,
+   "fastplay_hot": 38854,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -919,6 +919,33 @@
     "DIY创造"
    ],
    "link": "https://a.4399.cn/game-id-427396.html",
+   "boards": {},
+   "offboard": true
+  },
+  {
+   "name": "词条拼装大战2-玩家自制版",
+   "note": "B站：魔魔园｜商业合作wx(备注来意)：a1111155555c",
+   "up": "魔魔园",
+   "blocked": "",
+   "extra": "商业合作wx(备注来意)：a1111155555c",
+   "matched": true,
+   "gid": "427358",
+   "game": "词条拼装大战2-玩家自制版",
+   "candidates": [],
+   "icon": "https://fs.img4399.com/ma/427358_logo2_b9e9.jpg",
+   "download": 40,
+   "subscribe": 0,
+   "star": null,
+   "comment_count": 0,
+   "fastplay_hot": 0,
+   "kind": "策略游戏",
+   "event": "",
+   "tags": [
+    "休闲",
+    "弹幕",
+    "Roguelike"
+   ],
+   "link": "https://a.4399.cn/game-id-427358.html",
    "boards": {},
    "offboard": true
   }
