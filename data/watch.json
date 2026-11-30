@@ -1,15 +1,15 @@
 {
  "date": "2026-11-30",
- "started_at": "2026-11-30 10:40:07",
+ "started_at": "2026-11-30 10:50:57",
  "boards": {
   "new": 177,
-  "hot": 300,
-  "all": 300,
-  "erci": 255,
-  "subscribe": 271,
+  "hot": 308,
+  "all": 316,
+  "erci": 261,
+  "subscribe": 287,
   "h5": 300
  },
- "total_unique": 1251,
+ "total_unique": 1233,
  "items": [
   {
    "name": "废狱捉迷藏",
@@ -300,7 +300,7 @@
    ],
    "link": "https://a.4399.cn/game-id-428516.html",
    "boards": {
-    "new": 43
+    "new": 46
    },
    "offboard": false
   },
@@ -398,11 +398,11 @@
    "game": "三角洲曼德尔砖模拟器-无限抽枪皮",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/428331_logo2_107a.jpg",
-   "download": 1625,
+   "download": 1626,
    "subscribe": 0,
    "star": "6",
    "comment_count": 0,
-   "fastplay_hot": 1594,
+   "fastplay_hot": 1595,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -413,7 +413,7 @@
    "link": "https://a.4399.cn/game-id-428331.html",
    "boards": {
     "new": 25,
-    "hot": 209
+    "hot": 204
    },
    "offboard": false
   },
@@ -428,11 +428,11 @@
    "game": "三角洲红皮抽奖模拟器-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/428142_logo2_2ef5.jpg",
-   "download": 39360,
+   "download": 39381,
    "subscribe": 0,
    "star": 7.5,
    "comment_count": 27,
-   "fastplay_hot": 38802,
+   "fastplay_hot": 38823,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -443,7 +443,7 @@
    "link": "https://a.4399.cn/game-id-428142.html",
    "boards": {
     "new": 2,
-    "hot": 15,
+    "hot": 303,
     "all": 48
    },
    "offboard": false
@@ -459,11 +459,11 @@
    "game": "嘉豪模拟器-威龙过二员",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/428097_logo2_4a58.jpg",
-   "download": 4781,
+   "download": 4785,
    "subscribe": 0,
    "star": 4,
    "comment_count": 12,
-   "fastplay_hot": 4641,
+   "fastplay_hot": 4645,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -475,7 +475,7 @@
    "boards": {
     "new": 9,
     "hot": 101,
-    "all": 278
+    "all": 264
    },
    "offboard": false
   },
@@ -559,11 +559,11 @@
    "game": "三角洲锻刀模拟器-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/427907_logo2_54e9.jpg",
-   "download": 1324,
+   "download": 1326,
    "subscribe": 0,
    "star": "6",
    "comment_count": 1,
-   "fastplay_hot": 1303,
+   "fastplay_hot": 1305,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -823,7 +823,7 @@
    ],
    "link": "https://a.4399.cn/game-id-429229.html",
    "boards": {
-    "new": 23
+    "new": 30
    },
    "offboard": false
   },
@@ -838,11 +838,11 @@
    "game": "花光100亿哈夫币-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/429235_logo2_fd0b.jpg",
-   "download": 822,
+   "download": 823,
    "subscribe": 0,
    "star": "6",
    "comment_count": 0,
-   "fastplay_hot": 798,
+   "fastplay_hot": 799,
    "kind": "休闲",
    "event": "14:00试玩上线",
    "tags": [
@@ -852,8 +852,8 @@
    ],
    "link": "https://a.4399.cn/game-id-429235.html",
    "boards": {
-    "new": 10,
-    "hot": 164
+    "new": 13,
+    "hot": 175
    },
    "offboard": false
   },
@@ -868,11 +868,11 @@
    "game": "你的世界-MC斗蛐蛐",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/429154_logo2_5dff.jpg",
-   "download": 222,
+   "download": 223,
    "subscribe": 0,
    "star": "7",
    "comment_count": 2,
-   "fastplay_hot": 215,
+   "fastplay_hot": 216,
    "kind": "策略",
    "event": "",
    "tags": [
@@ -885,6 +885,17 @@
     "new": 66
    },
    "offboard": false
+  },
+  {
+   "name": "我的世界-网页版",
+   "note": "",
+   "up": "土豆味小哲",
+   "blocked": "",
+   "extra": "合作V：Buyuowo",
+   "matched": false,
+   "gid": "",
+   "candidates": [],
+   "pending": false
   }
  ]
 }
