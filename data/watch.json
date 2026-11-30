@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "started_at": "2026-11-30 11:00:47",
+ "started_at": "2026-11-30 11:01:45",
  "boards": {
   "new": 177,
   "hot": 300,
@@ -428,11 +428,11 @@
    "game": "三角洲红皮抽奖模拟器-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/428142_logo2_2ef5.jpg",
-   "download": 39401,
+   "download": 39404,
    "subscribe": 0,
    "star": 7.5,
    "comment_count": 27,
-   "fastplay_hot": 38841,
+   "fastplay_hot": 38844,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -899,8 +899,8 @@
    "name": "差不多电脑店-装机模拟器",
    "note": "B站：-会飞的蝈蝈-｜已屏蔽 地区",
    "up": "-会飞的蝈蝈-",
-   "blocked": "已屏蔽 地区",
-   "extra": "",
+   "blocked": "已屏蔽（未说明地区）",
+   "extra": "商务合作vx：guozijian866",
    "matched": true,
    "gid": "427396",
    "game": "差不多电脑店-装机模拟器",
