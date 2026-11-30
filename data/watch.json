@@ -1,15 +1,15 @@
 {
  "date": "2026-11-30",
- "started_at": "2026-11-30 11:17:03",
+ "started_at": "2026-11-30 11:18:45",
  "boards": {
   "new": 177,
   "hot": 300,
   "all": 300,
   "erci": 258,
   "subscribe": 271,
-  "h5": 314
+  "h5": 307
  },
- "total_unique": 1242,
+ "total_unique": 1235,
  "items": [
   {
    "name": "废狱捉迷藏",
@@ -428,11 +428,11 @@
    "game": "三角洲红皮抽奖模拟器-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/428142_logo2_2ef5.jpg",
-   "download": 39450,
+   "download": 39461,
    "subscribe": 0,
    "star": 7.5,
    "comment_count": 27,
-   "fastplay_hot": 38889,
+   "fastplay_hot": 38898,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -459,11 +459,11 @@
    "game": "嘉豪模拟器-威龙过二员",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/428097_logo2_4a58.jpg",
-   "download": 4790,
+   "download": 4791,
    "subscribe": 0,
    "star": 4,
    "comment_count": 12,
-   "fastplay_hot": 4649,
+   "fastplay_hot": 4651,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -559,11 +559,11 @@
    "game": "三角洲锻刀模拟器-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/427907_logo2_54e9.jpg",
-   "download": 1327,
+   "download": 1328,
    "subscribe": 0,
    "star": "6",
    "comment_count": 1,
-   "fastplay_hot": 1306,
+   "fastplay_hot": 1307,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -866,11 +866,11 @@
    "game": "你的世界-MC斗蛐蛐",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/429154_logo2_5dff.jpg",
-   "download": 224,
+   "download": 225,
    "subscribe": 0,
    "star": "7",
    "comment_count": 2,
-   "fastplay_hot": 217,
+   "fastplay_hot": 218,
    "kind": "策略",
    "event": "",
    "tags": [
@@ -977,6 +977,33 @@
     "new": 100
    },
    "offboard": false
+  },
+  {
+   "name": "奶龙非凡之爱-玩家自制版",
+   "note": "B站：欧了么哒",
+   "up": "欧了么哒",
+   "blocked": "",
+   "extra": "",
+   "matched": true,
+   "gid": "427217",
+   "game": "奶龙非凡之爱-玩家自制版",
+   "candidates": [],
+   "icon": "https://fs.img4399.com/ma/427217_logo2_5663.jpg",
+   "download": 60,
+   "subscribe": 0,
+   "star": null,
+   "comment_count": 0,
+   "fastplay_hot": 0,
+   "kind": "休闲娱乐",
+   "event": "",
+   "tags": [
+    "休闲",
+    "点击",
+    "养成"
+   ],
+   "link": "https://a.4399.cn/game-id-427217.html",
+   "boards": {},
+   "offboard": true
   }
  ]
 }
