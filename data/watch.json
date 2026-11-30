@@ -1,15 +1,15 @@
 {
  "date": "2026-11-30",
- "started_at": "2026-11-30 11:05:08",
+ "started_at": "2026-11-30 11:16:05",
  "boards": {
   "new": 177,
   "hot": 300,
   "all": 300,
   "erci": 258,
   "subscribe": 271,
-  "h5": 300
+  "h5": 314
  },
- "total_unique": 1248,
+ "total_unique": 1242,
  "items": [
   {
    "name": "废狱捉迷藏",
@@ -428,11 +428,11 @@
    "game": "三角洲红皮抽奖模拟器-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/428142_logo2_2ef5.jpg",
-   "download": 39414,
+   "download": 39450,
    "subscribe": 0,
    "star": 7.5,
    "comment_count": 27,
-   "fastplay_hot": 38854,
+   "fastplay_hot": 38889,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -459,11 +459,11 @@
    "game": "嘉豪模拟器-威龙过二员",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/428097_logo2_4a58.jpg",
-   "download": 4787,
+   "download": 4790,
    "subscribe": 0,
    "star": 4,
    "comment_count": 12,
-   "fastplay_hot": 4647,
+   "fastplay_hot": 4649,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -673,7 +673,7 @@
    "game": "咒术回战·跳一跳-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/427719_logo2_8453.jpg",
-   "download": 472,
+   "download": 473,
    "subscribe": 0,
    "star": "6",
    "comment_count": 1,
@@ -807,11 +807,11 @@
    "game": "三角洲合成大红-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/429229_logo2_d475.jpg",
-   "download": 435,
+   "download": 436,
    "subscribe": 0,
    "star": "6",
    "comment_count": 0,
-   "fastplay_hot": 423,
+   "fastplay_hot": 424,
    "kind": "休闲",
    "event": "14:00试玩上线",
    "tags": [
@@ -948,6 +948,35 @@
    "link": "https://a.4399.cn/game-id-427358.html",
    "boards": {},
    "offboard": true
+  },
+  {
+   "name": "我的影境-影之刃零像素3D版",
+   "note": "B站：小钴钼｜商务合作v：maguabd」",
+   "up": "小钴钼",
+   "blocked": "",
+   "extra": "商务合作v：maguabd」",
+   "matched": true,
+   "gid": "427305",
+   "game": "我的影境-影之刃零像素3D版",
+   "candidates": [],
+   "icon": "https://fs.img4399.com/ma/427305_logo2_a0d1.jpg",
+   "download": 447,
+   "subscribe": 0,
+   "star": "7",
+   "comment_count": 3,
+   "fastplay_hot": 418,
+   "kind": "动作",
+   "event": "",
+   "tags": [
+    "动作",
+    "像素",
+    "3D"
+   ],
+   "link": "https://a.4399.cn/game-id-427305.html",
+   "boards": {
+    "new": 100
+   },
+   "offboard": false
   }
  ]
 }
