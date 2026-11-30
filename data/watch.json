@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "started_at": "2026-11-30 09:45:03",
+ "started_at": "2026-11-30 09:49:02",
  "boards": {
   "new": 177,
   "hot": 300,
@@ -402,7 +402,7 @@
    "subscribe": 0,
    "star": "6",
    "comment_count": 0,
-   "fastplay_hot": 1588,
+   "fastplay_hot": 1589,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -428,11 +428,11 @@
    "game": "三角洲红皮抽奖模拟器-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/428142_logo2_2ef5.jpg",
-   "download": 39226,
+   "download": 39239,
    "subscribe": 0,
    "star": 7.6,
    "comment_count": 26,
-   "fastplay_hot": 38669,
+   "fastplay_hot": 38681,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -459,11 +459,11 @@
    "game": "嘉豪模拟器-威龙过二员",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/428097_logo2_4a58.jpg",
-   "download": 4775,
+   "download": 4776,
    "subscribe": 0,
    "star": 4,
    "comment_count": 12,
-   "fastplay_hot": 4635,
+   "fastplay_hot": 4636,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -795,6 +795,65 @@
    "link": "https://a.4399.cn/game-id-427511.html",
    "boards": {
     "new": 77
+   },
+   "offboard": false
+  },
+  {
+   "name": "三角洲合成大红",
+   "note": "",
+   "up": "晨露ZLQ",
+   "blocked": "已屏蔽 上海、山东、四川地区",
+   "extra": "商务V：Summer6th-01｜个人商务V：XHeiBD",
+   "matched": true,
+   "gid": "429229",
+   "game": "三角洲合成大红-玩家自制版",
+   "candidates": [],
+   "icon": "https://fs.img4399.com/ma/429229_logo2_d475.jpg",
+   "download": 435,
+   "subscribe": 0,
+   "star": "6",
+   "comment_count": 0,
+   "fastplay_hot": 423,
+   "kind": "休闲",
+   "event": "14:00试玩上线",
+   "tags": [
+    "合成",
+    "休闲",
+    "点击"
+   ],
+   "link": "https://a.4399.cn/game-id-429229.html",
+   "boards": {
+    "new": 23
+   },
+   "offboard": false
+  },
+  {
+   "name": "花光100亿哈夫币",
+   "note": "",
+   "up": "晨露ZLQ",
+   "blocked": "已屏蔽 上海、山东、四川地区",
+   "extra": "商务V：Summer6th-01｜个人商务V：XHeiBD",
+   "matched": true,
+   "gid": "429235",
+   "game": "花光100亿哈夫币-玩家自制版",
+   "candidates": [],
+   "icon": "https://fs.img4399.com/ma/429235_logo2_fd0b.jpg",
+   "download": 821,
+   "subscribe": 0,
+   "star": "6",
+   "comment_count": 0,
+   "fastplay_hot": 797,
+   "kind": "休闲",
+   "event": "14:00试玩上线",
+   "tags": [
+    "休闲",
+    "魔性",
+    "解压"
+   ],
+   "link": "https://a.4399.cn/game-id-429235.html",
+   "boards": {
+    "new": 9,
+    "hot": 163
    },
    "offboard": false
   }
