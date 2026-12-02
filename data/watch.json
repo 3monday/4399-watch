@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "started_at": "2026-12-02 09:45:05",
+ "started_at": "2026-12-02 11:44:52",
  "boards": {
   "new": 192,
   "hot": 300,
@@ -519,7 +519,7 @@
    "game": "钓鱼之王-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/428091_logo2_1631.jpg",
-   "download": 152,
+   "download": 153,
    "subscribe": 0,
    "star": null,
    "comment_count": 0,
@@ -701,7 +701,7 @@
    "game": "战地指挥官-情怀复活",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/427485_logo2_9b80.jpg",
-   "download": 167,
+   "download": 168,
    "subscribe": 0,
    "star": null,
    "comment_count": 0,
@@ -934,7 +934,7 @@
    "game": "词条拼装大战2-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/427358_logo2_b9e9.jpg",
-   "download": 44,
+   "download": 45,
    "subscribe": 0,
    "star": null,
    "comment_count": 0,
@@ -1084,7 +1084,7 @@
    "game": "迷你世界格斗-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/426501_logo2_8503.jpg",
-   "download": 157,
+   "download": 158,
    "subscribe": 0,
    "star": null,
    "comment_count": 0,
@@ -1242,6 +1242,33 @@
     "new": 62
    },
    "offboard": false
+  },
+  {
+   "name": "开山海:对阵篇",
+   "note": "B站：MARK__33｜群：1109868155｜已屏蔽上海、北京地区",
+   "up": "",
+   "blocked": "",
+   "extra": "",
+   "matched": true,
+   "gid": "429705",
+   "game": "开山海:对阵篇-自走棋增量",
+   "candidates": [],
+   "icon": "https://fs.img4399.com/ma/429705_logo2_c9c7.jpg",
+   "download": 0,
+   "subscribe": 0,
+   "star": null,
+   "comment_count": 0,
+   "fastplay_hot": 0,
+   "kind": "休闲娱乐",
+   "event": "",
+   "tags": [
+    "像素",
+    "策略",
+    "Roguelike"
+   ],
+   "link": "https://a.4399.cn/game-id-429705.html",
+   "boards": {},
+   "offboard": true
   }
  ]
 }
