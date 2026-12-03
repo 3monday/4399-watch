@@ -1,15 +1,15 @@
 {
  "date": "2026-12-03",
- "started_at": "2026-12-03 16:49:36",
+ "started_at": "2026-12-03 16:59:02",
  "boards": {
-  "new": 199,
-  "hot": 318,
+  "new": 187,
+  "hot": 300,
   "all": 300,
-  "erci": 264,
-  "subscribe": 278,
+  "erci": 251,
+  "subscribe": 271,
   "h5": 300
  },
- "total_unique": 1219,
+ "total_unique": 1247,
  "items": [
   {
    "name": "废狱捉迷藏",
@@ -24,10 +24,10 @@
    "icon": "https://fs.img4399.com/ma/428836_logo2_de54.jpg",
    "download": 50,
    "subscribe": 0,
-   "star": null,
+   "star": "6",
    "comment_count": 0,
    "fastplay_hot": 48,
-   "kind": "休闲娱乐",
+   "kind": "休闲",
    "event": "",
    "tags": [
     "休闲",
@@ -35,8 +35,10 @@
     "治愈"
    ],
    "link": "https://a.4399.cn/game-id-428836.html",
-   "boards": {},
-   "offboard": true
+   "boards": {
+    "new": 119
+   },
+   "offboard": false
   },
   {
    "name": "公理反击战",
@@ -184,11 +186,11 @@
    "game": "根本没有这么愤怒的小鸟-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/428765_logo2_efd7.jpg",
-   "download": 72,
+   "download": 73,
    "subscribe": 0,
    "star": "6",
    "comment_count": 0,
-   "fastplay_hot": 69,
+   "fastplay_hot": 70,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -198,7 +200,7 @@
    ],
    "link": "https://a.4399.cn/game-id-428765.html",
    "boards": {
-    "new": 100
+    "new": 98
    },
    "offboard": false
   },
@@ -321,7 +323,7 @@
    ],
    "link": "https://a.4399.cn/game-id-428385.html",
    "boards": {
-    "new": 79
+    "new": 82
    },
    "offboard": false
   },
@@ -390,11 +392,11 @@
    "game": "三角洲曼德尔砖模拟器-无限抽枪皮",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/428331_logo2_107a.jpg",
-   "download": 2471,
+   "download": 2476,
    "subscribe": 0,
    "star": "6",
    "comment_count": 0,
-   "fastplay_hot": 2422,
+   "fastplay_hot": 2427,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -404,7 +406,7 @@
    ],
    "link": "https://a.4399.cn/game-id-428331.html",
    "boards": {
-    "new": 194,
+    "new": 15,
     "hot": 161
    },
    "offboard": false
@@ -420,11 +422,11 @@
    "game": "三角洲红皮抽奖模拟器-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/428142_logo2_2ef5.jpg",
-   "download": 53071,
+   "download": 53093,
    "subscribe": 0,
    "star": 7.7,
    "comment_count": 39,
-   "fastplay_hot": 52283,
+   "fastplay_hot": 52305,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -434,8 +436,8 @@
    ],
    "link": "https://a.4399.cn/game-id-428142.html",
    "boards": {
-    "new": 181,
-    "hot": 313,
+    "new": 2,
+    "hot": 15,
     "all": 34
    },
    "offboard": false
@@ -451,11 +453,11 @@
    "game": "嘉豪模拟器-威龙过二员",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/428097_logo2_4a58.jpg",
-   "download": 8041,
+   "download": 8058,
    "subscribe": 0,
    "star": 5.8,
    "comment_count": 24,
-   "fastplay_hot": 7823,
+   "fastplay_hot": 7839,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -465,9 +467,9 @@
    ],
    "link": "https://a.4399.cn/game-id-428097.html",
    "boards": {
-    "new": 184,
+    "new": 5,
     "hot": 62,
-    "all": 166
+    "all": 165
    },
    "offboard": false
   },
@@ -496,7 +498,7 @@
    ],
    "link": "https://a.4399.cn/game-id-428096.html",
    "boards": {
-    "new": 129
+    "new": 131
    },
    "offboard": false
   },
@@ -525,7 +527,7 @@
    ],
    "link": "https://a.4399.cn/game-id-428091.html",
    "boards": {
-    "new": 154
+    "new": 144
    },
    "offboard": false
   },
@@ -551,11 +553,11 @@
    "game": "三角洲锻刀模拟器-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/427907_logo2_54e9.jpg",
-   "download": 1963,
+   "download": 1964,
    "subscribe": 0,
    "star": "6",
    "comment_count": 1,
-   "fastplay_hot": 1936,
+   "fastplay_hot": 1937,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -566,7 +568,7 @@
    "link": "https://a.4399.cn/game-id-427907.html",
    "boards": {
     "new": 22,
-    "hot": 237
+    "hot": 239
    },
    "offboard": false
   },
@@ -595,7 +597,7 @@
    ],
    "link": "https://a.4399.cn/game-id-427886.html",
    "boards": {
-    "new": 156
+    "new": 162
    },
    "offboard": false
   },
@@ -612,10 +614,10 @@
    "icon": "https://fs.img4399.com/ma/427785_logo2_f40a.jpg",
    "download": 76,
    "subscribe": 0,
-   "star": null,
+   "star": "6",
    "comment_count": 0,
    "fastplay_hot": 74,
-   "kind": "休闲娱乐",
+   "kind": "休闲",
    "event": "",
    "tags": [
     "休闲",
@@ -623,8 +625,10 @@
     "修仙"
    ],
    "link": "https://a.4399.cn/game-id-427785.html",
-   "boards": {},
-   "offboard": true
+   "boards": {
+    "new": 187
+   },
+   "offboard": false
   },
   {
    "name": "膨胀的奶娃",
@@ -651,7 +655,7 @@
    ],
    "link": "https://a.4399.cn/game-id-427721.html",
    "boards": {
-    "new": 114
+    "new": 121
    },
    "offboard": false
   },
@@ -680,7 +684,7 @@
    ],
    "link": "https://a.4399.cn/game-id-427719.html",
    "boards": {
-    "new": 115
+    "new": 112
    },
    "offboard": false
   },
@@ -785,7 +789,7 @@
    ],
    "link": "https://a.4399.cn/game-id-427511.html",
    "boards": {
-    "new": 105
+    "new": 106
    },
    "offboard": false
   },
@@ -829,11 +833,11 @@
    "game": "花光100亿哈夫币-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/429235_logo2_fd0b.jpg",
-   "download": 1234,
+   "download": 1235,
    "subscribe": 0,
    "star": "6",
    "comment_count": 0,
-   "fastplay_hot": 1205,
+   "fastplay_hot": 1206,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -843,8 +847,8 @@
    ],
    "link": "https://a.4399.cn/game-id-429235.html",
    "boards": {
-    "new": 198,
-    "hot": 218
+    "new": 19,
+    "hot": 220
    },
    "offboard": false
   },
@@ -873,7 +877,7 @@
    ],
    "link": "https://a.4399.cn/game-id-429154.html",
    "boards": {
-    "new": 104
+    "new": 103
    },
    "offboard": false
   },
@@ -940,7 +944,7 @@
    ],
    "link": "https://a.4399.cn/game-id-427358.html",
    "boards": {
-    "new": 170
+    "new": 179
    },
    "offboard": false
   },
@@ -969,7 +973,7 @@
    ],
    "link": "https://a.4399.cn/game-id-427305.html",
    "boards": {
-    "new": 122
+    "new": 124
    },
    "offboard": false
   },
@@ -1092,7 +1096,7 @@
    ],
    "link": "https://a.4399.cn/game-id-426501.html",
    "boards": {
-    "new": 143
+    "new": 158
    },
    "offboard": false
   },
@@ -1148,7 +1152,7 @@
    ],
    "link": "https://a.4399.cn/game-id-429356.html",
    "boards": {
-    "new": 94
+    "new": 92
    },
    "offboard": false
   },
@@ -1177,7 +1181,7 @@
    ],
    "link": "https://a.4399.cn/game-id-429451.html",
    "boards": {
-    "new": 74
+    "new": 76
    },
    "offboard": false
   },
@@ -1233,7 +1237,7 @@
    ],
    "link": "https://a.4399.cn/game-id-429597.html",
    "boards": {
-    "new": 83
+    "new": 85
    },
    "offboard": false
   },
@@ -1262,7 +1266,7 @@
    ],
    "link": "https://a.4399.cn/game-id-429705.html",
    "boards": {
-    "new": 82
+    "new": 80
    },
    "offboard": false
   },
@@ -1279,19 +1283,21 @@
    "icon": "https://fs.img4399.com/ma/429790_logo2_3083.jpg",
    "download": 3,
    "subscribe": 0,
-   "star": null,
+   "star": "6",
    "comment_count": 0,
    "fastplay_hot": 3,
-   "kind": "休闲娱乐",
-   "event": "",
+   "kind": "休闲",
+   "event": "16:00试玩上线",
    "tags": [
     "剧情",
     "休闲",
     "像素"
    ],
    "link": "https://a.4399.cn/game-id-429790.html",
-   "boards": {},
-   "offboard": true
+   "boards": {
+    "new": 146
+   },
+   "offboard": false
   },
   {
    "name": "罗小黑战记妖灵簿-情怀复活",
@@ -1329,7 +1335,7 @@
    ],
    "link": "https://a.4399.cn/game-id-429821.html",
    "boards": {
-    "new": 124
+    "new": 126
    },
    "offboard": false
   },
@@ -1373,19 +1379,21 @@
    "icon": "https://fs.img4399.com/ma/429891_logo2_ed5f.jpg",
    "download": 3,
    "subscribe": 0,
-   "star": null,
+   "star": "6",
    "comment_count": 0,
    "fastplay_hot": 3,
-   "kind": "冒险游戏",
-   "event": "",
+   "kind": "冒险",
+   "event": "11:00试玩上线",
    "tags": [
     "冒险",
     "生存",
     "像素"
    ],
    "link": "https://a.4399.cn/game-id-429891.html",
-   "boards": {},
-   "offboard": true
+   "boards": {
+    "new": 151
+   },
+   "offboard": false
   },
   {
    "name": "刘晓艳行动",
