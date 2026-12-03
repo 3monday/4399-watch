@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "started_at": "2026-12-03 10:14:19",
+ "started_at": "2026-12-03 11:28:28",
  "boards": {
   "new": 189,
   "hot": 300,
@@ -255,7 +255,7 @@
    "game": "摸鱼大师",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/239028_logo2_7bc1.jpg",
-   "download": 26804,
+   "download": 26805,
    "subscribe": 0,
    "star": null,
    "comment_count": 0,
@@ -1321,7 +1321,7 @@
    "game": "怕踢中学:末日防线-阿衰同人",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/429821_logo2_bc63.jpg",
-   "download": 0,
+   "download": 1,
    "subscribe": 0,
    "star": null,
    "comment_count": 0,
@@ -1336,6 +1336,44 @@
    "link": "https://a.4399.cn/game-id-429821.html",
    "boards": {},
    "offboard": true
+  },
+  {
+   "name": "深渊秘窟",
+   "note": "B站：飞刀班长｜已屏蔽 上海、福建地区",
+   "up": "",
+   "blocked": "",
+   "extra": "",
+   "matched": true,
+   "gid": "429894",
+   "game": "深渊秘窟-玩家自制版",
+   "candidates": [],
+   "icon": "https://fs.img4399.com/ma/429894_logo2_1bb4.jpg",
+   "download": 0,
+   "subscribe": 0,
+   "star": null,
+   "comment_count": 0,
+   "fastplay_hot": 0,
+   "kind": "射击游戏",
+   "event": "",
+   "tags": [
+    "地牢",
+    "闯关",
+    "Roguelike"
+   ],
+   "link": "https://a.4399.cn/game-id-429894.html",
+   "boards": {},
+   "offboard": true
+  },
+  {
+   "name": "孤岛浮城",
+   "note": "B站：飞刀班长｜已屏蔽 上海、福建地区",
+   "up": "",
+   "blocked": "",
+   "extra": "",
+   "matched": false,
+   "gid": "",
+   "candidates": [],
+   "pending": false
   }
  ]
 }
