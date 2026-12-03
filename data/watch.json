@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "started_at": "2026-12-03 10:10:53",
+ "started_at": "2026-12-03 10:14:19",
  "boards": {
   "new": 189,
   "hot": 300,
@@ -1309,6 +1309,33 @@
    "gid": "428906",
    "candidates": [],
    "pending": true
+  },
+  {
+   "name": "怕踢中学:末日防线",
+   "note": "B站：阿衰的搞笑日常｜已屏蔽 上海、浙江地区",
+   "up": "",
+   "blocked": "",
+   "extra": "",
+   "matched": true,
+   "gid": "429821",
+   "game": "怕踢中学:末日防线-阿衰同人",
+   "candidates": [],
+   "icon": "https://fs.img4399.com/ma/429821_logo2_bc63.jpg",
+   "download": 0,
+   "subscribe": 0,
+   "star": null,
+   "comment_count": 0,
+   "fastplay_hot": 0,
+   "kind": "策略游戏",
+   "event": "",
+   "tags": [
+    "像素",
+    "策略",
+    "末日"
+   ],
+   "link": "https://a.4399.cn/game-id-429821.html",
+   "boards": {},
+   "offboard": true
   }
  ]
 }
