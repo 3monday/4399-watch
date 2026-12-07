@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "started_at": "2026-12-07 10:20:04",
+ "started_at": "2026-12-07 10:49:02",
  "boards": {
   "new": 177,
   "hot": 300,
@@ -747,11 +747,11 @@
    "game": "极寒末世模拟器-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/427531_logo2_683d.jpg",
-   "download": 89,
+   "download": 90,
    "subscribe": 0,
    "star": null,
    "comment_count": 0,
-   "fastplay_hot": 87,
+   "fastplay_hot": 88,
    "kind": "休闲娱乐",
    "event": "",
    "tags": [
@@ -929,11 +929,11 @@
    "game": "词条拼装大战2-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/427358_logo2_b9e9.jpg",
-   "download": 69,
+   "download": 70,
    "subscribe": 0,
    "star": null,
    "comment_count": 0,
-   "fastplay_hot": 68,
+   "fastplay_hot": 69,
    "kind": "策略游戏",
    "event": "",
    "tags": [
@@ -1548,6 +1548,17 @@
     "new": 34
    },
    "offboard": false
+  },
+  {
+   "name": "植物大战僵尸修仙版",
+   "note": "B站：秋秋秋秋叶子精｜修仙版交流群：1090980769｜唠嗑群：773626883｜要授权吧",
+   "up": "秋秋秋秋叶子精",
+   "blocked": "",
+   "extra": "",
+   "matched": false,
+   "gid": "",
+   "candidates": [],
+   "pending": false
   }
  ]
 }
