@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "started_at": "2026-12-08 10:52:26",
+ "started_at": "2026-12-08 10:54:23",
  "boards": {
   "new": 203,
   "hot": 304,
@@ -82,26 +82,10 @@
    "up": "李今君",
    "blocked": "已屏蔽 上海、辽宁地区",
    "extra": "群：635534830",
-   "matched": true,
+   "matched": false,
    "gid": "429144",
-   "game": "弹幕深渊-玩家自制版",
    "candidates": [],
-   "icon": "https://fs.img4399.com/ma/429144_logo2_63b1.jpg",
-   "download": 32,
-   "subscribe": 0,
-   "star": null,
-   "comment_count": 0,
-   "fastplay_hot": 27,
-   "kind": "射击游戏",
-   "event": "",
-   "tags": [
-    "像素",
-    "Roguelike",
-    "射击"
-   ],
-   "link": "https://a.4399.cn/game-id-429144.html",
-   "boards": {},
-   "offboard": true
+   "pending": true
   },
   {
    "name": "不小心成为了国王2",
@@ -138,10 +122,26 @@
    "up": "小多多mmm",
    "blocked": "已屏蔽 上海、广东地区",
    "extra": "",
-   "matched": false,
+   "matched": true,
    "gid": "428789",
+   "game": "废弃权重-像素肉鸽",
    "candidates": [],
-   "pending": true
+   "icon": "https://fs.img4399.com/ma/428789_logo2_ceb0.jpg",
+   "download": 5,
+   "subscribe": 0,
+   "star": null,
+   "comment_count": 0,
+   "fastplay_hot": 5,
+   "kind": "策略游戏",
+   "event": "",
+   "tags": [
+    "像素",
+    "Roguelike",
+    "冒险"
+   ],
+   "link": "https://a.4399.cn/game-id-428789.html",
+   "boards": {},
+   "offboard": true
   },
   {
    "name": "根本没有这么愤怒的小鸟",
@@ -285,26 +285,10 @@
    "up": "MARK__33",
    "blocked": "已屏蔽 上海、北京地区",
    "extra": "粉丝交流群：1109868155",
-   "matched": true,
+   "matched": false,
    "gid": "428363",
-   "game": "机战之王-玩家自制版",
    "candidates": [],
-   "icon": "https://fs.img4399.com/ma/428363_logo2_eb78.jpg",
-   "download": 44,
-   "subscribe": 0,
-   "star": null,
-   "comment_count": 0,
-   "fastplay_hot": 43,
-   "kind": "敏捷游戏",
-   "event": "",
-   "tags": [
-    "动作",
-    "模拟驾驶",
-    "休闲"
-   ],
-   "link": "https://a.4399.cn/game-id-428363.html",
-   "boards": {},
-   "offboard": true
+   "pending": true
   },
   {
    "name": "代号:系统冗余",
@@ -813,10 +797,26 @@
    "up": "魔魔园",
    "blocked": "",
    "extra": "商业合作wx(备注来意)：a1111155555c",
-   "matched": false,
+   "matched": true,
    "gid": "427358",
+   "game": "词条拼装大战2-玩家自制版",
    "candidates": [],
-   "pending": true
+   "icon": "https://fs.img4399.com/ma/427358_logo2_b9e9.jpg",
+   "download": 71,
+   "subscribe": 0,
+   "star": null,
+   "comment_count": 0,
+   "fastplay_hot": 70,
+   "kind": "策略游戏",
+   "event": "",
+   "tags": [
+    "休闲",
+    "弹幕",
+    "Roguelike"
+   ],
+   "link": "https://a.4399.cn/game-id-427358.html",
+   "boards": {},
+   "offboard": true
   },
   {
    "name": "我的影境-影之刃零像素3D版",
@@ -944,26 +944,10 @@
    "up": "小钴钼",
    "blocked": "已屏蔽 上海、山西地区",
    "extra": "商务合作v：maguabd",
-   "matched": true,
+   "matched": false,
    "gid": "429373",
-   "game": "城市猎车手-玩家自制版",
    "candidates": [],
-   "icon": "https://fs.img4399.com/ma/429373_logo2_115d.jpg",
-   "download": 13,
-   "subscribe": 0,
-   "star": null,
-   "comment_count": 0,
-   "fastplay_hot": 13,
-   "kind": "休闲娱乐",
-   "event": "",
-   "tags": [
-    "开放世界",
-    "高自由度",
-    "3D"
-   ],
-   "link": "https://a.4399.cn/game-id-429373.html",
-   "boards": {},
-   "offboard": true
+   "pending": true
   },
   {
    "name": "奶龙语翻译器",
@@ -1011,10 +995,26 @@
    "up": "",
    "blocked": "",
    "extra": "",
-   "matched": false,
+   "matched": true,
    "gid": "429557",
+   "game": "失控的九分钟-悬疑推理互动",
    "candidates": [],
-   "pending": true
+   "icon": "https://fs.img4399.com/ma/429557_logo2_a554.jpg",
+   "download": 4,
+   "subscribe": 0,
+   "star": null,
+   "comment_count": 0,
+   "fastplay_hot": 4,
+   "kind": "休闲娱乐",
+   "event": "",
+   "tags": [
+    "悬疑",
+    "推理",
+    "烧脑"
+   ],
+   "link": "https://a.4399.cn/game-id-429557.html",
+   "boards": {},
+   "offboard": true
   },
   {
    "name": "三角洲钓鱼模拟器",
@@ -1084,10 +1084,26 @@
    "up": "",
    "blocked": "",
    "extra": "",
-   "matched": false,
+   "matched": true,
    "gid": "429821",
+   "game": "怕踢中学:末日防线-阿衰同人",
    "candidates": [],
-   "pending": true
+   "icon": "https://fs.img4399.com/ma/429821_logo2_bc63.jpg",
+   "download": 39,
+   "subscribe": 0,
+   "star": null,
+   "comment_count": 0,
+   "fastplay_hot": 37,
+   "kind": "策略游戏",
+   "event": "",
+   "tags": [
+    "像素",
+    "策略",
+    "末日"
+   ],
+   "link": "https://a.4399.cn/game-id-429821.html",
+   "boards": {},
+   "offboard": true
   },
   {
    "name": "深渊秘窟",
@@ -1359,10 +1375,26 @@
    "up": "迷之也非",
    "blocked": "已屏蔽 上海、广东地区",
    "extra": "",
-   "matched": false,
+   "matched": true,
    "gid": "430364",
+   "game": "农忙模拟器-玩家自制版",
    "candidates": [],
-   "pending": true
+   "icon": "https://fs.img4399.com/ma/430364_logo2_fc6c.jpg",
+   "download": 7,
+   "subscribe": 0,
+   "star": null,
+   "comment_count": 0,
+   "fastplay_hot": 7,
+   "kind": "休闲娱乐",
+   "event": "",
+   "tags": [
+    "模拟器",
+    "休闲",
+    "第一人称"
+   ],
+   "link": "https://a.4399.cn/game-id-430364.html",
+   "boards": {},
+   "offboard": true
   },
   {
    "name": "愚公移山",
