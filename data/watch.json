@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "started_at": "2026-12-08 14:16:28",
+ "started_at": "2026-12-08 16:01:09",
  "boards": {
   "new": 203,
   "hot": 304,
@@ -1203,11 +1203,11 @@
    "game": "三角洲钓鱼模拟器-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/429597_logo2_be4c.jpg",
-   "download": 214,
+   "download": 215,
    "subscribe": 0,
    "star": null,
    "comment_count": 0,
-   "fastplay_hot": 204,
+   "fastplay_hot": 205,
    "kind": "休闲娱乐",
    "event": "",
    "tags": [
@@ -1297,11 +1297,11 @@
    "game": "怕踢中学:末日防线-阿衰同人",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/429821_logo2_bc63.jpg",
-   "download": 39,
+   "download": 40,
    "subscribe": 0,
    "star": null,
    "comment_count": 0,
-   "fastplay_hot": 37,
+   "fastplay_hot": 38,
    "kind": "策略游戏",
    "event": "",
    "tags": [
@@ -1721,6 +1721,33 @@
    "gid": "",
    "candidates": [],
    "pending": false
+  },
+  {
+   "name": "蛋仔捏捏捏",
+   "note": "B站：魔魔园｜商业合作wx(备注来意)：a1111155555c｜已屏蔽上海、黑龙江",
+   "up": "魔魔园",
+   "blocked": "已屏蔽 上海、黑龙江",
+   "extra": "",
+   "matched": true,
+   "gid": "430595",
+   "game": "蛋仔捏捏捏-脆皮捏模拟器",
+   "candidates": [],
+   "icon": "https://fs.img4399.com/ma/430595_logo2_2593.jpg",
+   "download": 0,
+   "subscribe": 0,
+   "star": null,
+   "comment_count": 0,
+   "fastplay_hot": 0,
+   "kind": "休闲娱乐",
+   "event": "",
+   "tags": [
+    "模拟器",
+    "解压",
+    "休闲"
+   ],
+   "link": "https://a.4399.cn/game-id-430595.html",
+   "boards": {},
+   "offboard": true
   }
  ]
 }
