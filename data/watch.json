@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "started_at": "2026-12-08 11:23:31",
+ "started_at": "2026-12-08 13:37:44",
  "boards": {
   "new": 203,
   "hot": 304,
@@ -44,10 +44,26 @@
    "up": "纯爱匈牙利",
    "blocked": "已屏蔽 上海湖南",
    "extra": "",
-   "matched": false,
+   "matched": true,
    "gid": "429124",
+   "game": "公理反击战-玩家自制版",
    "candidates": [],
-   "pending": true
+   "icon": "https://fs.img4399.com/ma/429124_logo2_2220.jpg",
+   "download": 47,
+   "subscribe": 0,
+   "star": null,
+   "comment_count": 0,
+   "fastplay_hot": 46,
+   "kind": "动作游戏",
+   "event": "",
+   "tags": [
+    "动作",
+    "横版",
+    "像素"
+   ],
+   "link": "https://a.4399.cn/game-id-429124.html",
+   "boards": {},
+   "offboard": true
   },
   {
    "name": "影之刃竹-竹节人侠客",
@@ -55,10 +71,26 @@
    "up": "迷之也非",
    "blocked": "已屏蔽 上海广东",
    "extra": "",
-   "matched": false,
+   "matched": true,
    "gid": "428981",
+   "game": "影之刃竹-竹节人侠客",
    "candidates": [],
-   "pending": true
+   "icon": "https://fs.img4399.com/ma/428981_logo2_291a.jpg",
+   "download": 43,
+   "subscribe": 0,
+   "star": null,
+   "comment_count": 0,
+   "fastplay_hot": 43,
+   "kind": "动作游戏",
+   "event": "",
+   "tags": [
+    "动作",
+    "3D",
+    "格斗"
+   ],
+   "link": "https://a.4399.cn/game-id-428981.html",
+   "boards": {},
+   "offboard": true
   },
   {
    "name": "弹幕深渊",
@@ -66,10 +98,26 @@
    "up": "李今君",
    "blocked": "已屏蔽 上海、辽宁地区",
    "extra": "群：635534830",
-   "matched": false,
+   "matched": true,
    "gid": "429144",
+   "game": "弹幕深渊-玩家自制版",
    "candidates": [],
-   "pending": true
+   "icon": "https://fs.img4399.com/ma/429144_logo2_63b1.jpg",
+   "download": 32,
+   "subscribe": 0,
+   "star": null,
+   "comment_count": 0,
+   "fastplay_hot": 27,
+   "kind": "射击游戏",
+   "event": "",
+   "tags": [
+    "像素",
+    "Roguelike",
+    "射击"
+   ],
+   "link": "https://a.4399.cn/game-id-429144.html",
+   "boards": {},
+   "offboard": true
   },
   {
    "name": "不小心成为了国王2",
@@ -173,10 +221,26 @@
    "up": "永生徒QWQ",
    "blocked": "已屏蔽 上海、湖北地区",
    "extra": "",
-   "matched": false,
+   "matched": true,
    "gid": "428574",
+   "game": "赛博电玩厅-玩家自制版",
    "candidates": [],
-   "pending": true
+   "icon": "https://fs.img4399.com/ma/428574_logo2_86f6.jpg",
+   "download": 21,
+   "subscribe": 0,
+   "star": null,
+   "comment_count": 0,
+   "fastplay_hot": 20,
+   "kind": "休闲娱乐",
+   "event": "",
+   "tags": [
+    "像素",
+    "街机",
+    "休闲"
+   ],
+   "link": "https://a.4399.cn/game-id-428574.html",
+   "boards": {},
+   "offboard": true
   },
   {
    "name": "摸鱼大师",
@@ -184,10 +248,26 @@
    "up": "洪山桥小老板",
    "blocked": "已屏蔽 上海地区",
    "extra": "",
-   "matched": false,
+   "matched": true,
    "gid": "239028",
+   "game": "摸鱼大师",
    "candidates": [],
-   "pending": true
+   "icon": "https://fs.img4399.com/ma/239028_logo2_7bc1.jpg",
+   "download": 26832,
+   "subscribe": 0,
+   "star": null,
+   "comment_count": 0,
+   "fastplay_hot": 23329,
+   "kind": "休闲娱乐",
+   "event": "",
+   "tags": [
+    "解压",
+    "放置",
+    "点击"
+   ],
+   "link": "https://a.4399.cn/game-id-239028.html",
+   "boards": {},
+   "offboard": true
   },
   {
    "name": "三角洲干员大乱斗",
@@ -258,11 +338,11 @@
    "game": "机战之王-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/428363_logo2_eb78.jpg",
-   "download": 44,
+   "download": 45,
    "subscribe": 0,
    "star": null,
    "comment_count": 0,
-   "fastplay_hot": 43,
+   "fastplay_hot": 44,
    "kind": "敏捷游戏",
    "event": "",
    "tags": [
@@ -434,11 +514,11 @@
    "game": "钓鱼之王-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/428091_logo2_1631.jpg",
-   "download": 192,
+   "download": 193,
    "subscribe": 0,
    "star": null,
    "comment_count": 0,
-   "fastplay_hot": 169,
+   "fastplay_hot": 170,
    "kind": "休闲娱乐",
    "event": "",
    "tags": [
@@ -527,10 +607,26 @@
    "up": "梅莉的奈投",
    "blocked": "已屏蔽 上海、湖北",
    "extra": "",
-   "matched": false,
+   "matched": true,
    "gid": "427785",
+   "game": "宝黄天交易所-蛊真人",
    "candidates": [],
-   "pending": true
+   "icon": "https://fs.img4399.com/ma/427785_logo2_f40a.jpg",
+   "download": 108,
+   "subscribe": 0,
+   "star": null,
+   "comment_count": 0,
+   "fastplay_hot": 104,
+   "kind": "休闲娱乐",
+   "event": "",
+   "tags": [
+    "休闲",
+    "模拟经营",
+    "修仙"
+   ],
+   "link": "https://a.4399.cn/game-id-427785.html",
+   "boards": {},
+   "offboard": true
   },
   {
    "name": "膨胀的奶娃",
@@ -647,10 +743,26 @@
    "up": "摇润号",
    "blocked": "",
    "extra": "",
-   "matched": false,
+   "matched": true,
    "gid": "427531",
+   "game": "极寒末世模拟器-玩家自制版",
    "candidates": [],
-   "pending": true
+   "icon": "https://fs.img4399.com/ma/427531_logo2_683d.jpg",
+   "download": 91,
+   "subscribe": 0,
+   "star": null,
+   "comment_count": 0,
+   "fastplay_hot": 89,
+   "kind": "休闲娱乐",
+   "event": "",
+   "tags": [
+    "模拟经营",
+    "休闲",
+    "末日"
+   ],
+   "link": "https://a.4399.cn/game-id-427531.html",
+   "boards": {},
+   "offboard": true
   },
   {
    "name": "无畏契约每日商店",
@@ -907,10 +1019,26 @@
    "up": "艾若Era",
    "blocked": "",
    "extra": "商务v:Eralord｜要授权吧",
-   "matched": false,
+   "matched": true,
    "gid": "426980",
+   "game": "纸面扒手-玩家自制版",
    "candidates": [],
-   "pending": true
+   "icon": "https://fs.img4399.com/ma/426980_logo2_f0bf.jpg",
+   "download": 18,
+   "subscribe": 0,
+   "star": null,
+   "comment_count": 0,
+   "fastplay_hot": 18,
+   "kind": "敏捷游戏",
+   "event": "",
+   "tags": [
+    "休闲",
+    "手残党",
+    "点击"
+   ],
+   "link": "https://a.4399.cn/game-id-426980.html",
+   "boards": {},
+   "offboard": true
   },
   {
    "name": "炒股钓鱼佬-玩家自制版",
@@ -976,10 +1104,26 @@
    "up": "小钴钼",
    "blocked": "已屏蔽 上海、山西地区",
    "extra": "商务合作v：maguabd",
-   "matched": false,
+   "matched": true,
    "gid": "429373",
+   "game": "城市猎车手-玩家自制版",
    "candidates": [],
-   "pending": true
+   "icon": "https://fs.img4399.com/ma/429373_logo2_115d.jpg",
+   "download": 13,
+   "subscribe": 0,
+   "star": null,
+   "comment_count": 0,
+   "fastplay_hot": 13,
+   "kind": "休闲娱乐",
+   "event": "",
+   "tags": [
+    "开放世界",
+    "高自由度",
+    "3D"
+   ],
+   "link": "https://a.4399.cn/game-id-429373.html",
+   "boards": {},
+   "offboard": true
   },
   {
    "name": "奶龙语翻译器",
@@ -1054,10 +1198,26 @@
    "up": "",
    "blocked": "",
    "extra": "",
-   "matched": false,
+   "matched": true,
    "gid": "429597",
+   "game": "三角洲钓鱼模拟器-玩家自制版",
    "candidates": [],
-   "pending": true
+   "icon": "https://fs.img4399.com/ma/429597_logo2_be4c.jpg",
+   "download": 214,
+   "subscribe": 0,
+   "star": null,
+   "comment_count": 0,
+   "fastplay_hot": 204,
+   "kind": "休闲娱乐",
+   "event": "",
+   "tags": [
+    "休闲",
+    "收集",
+    "解压"
+   ],
+   "link": "https://a.4399.cn/game-id-429597.html",
+   "boards": {},
+   "offboard": true
   },
   {
    "name": "开山海:对阵篇",
@@ -1094,10 +1254,26 @@
    "up": "蛮古月子",
    "blocked": "已屏蔽 上海、广东地区",
    "extra": "群：580979940",
-   "matched": false,
+   "matched": true,
    "gid": "429790",
+   "game": "手机QQ2010:诺基亚里的秘密",
    "candidates": [],
-   "pending": true
+   "icon": "https://fs.img4399.com/ma/429790_logo2_3083.jpg",
+   "download": 22,
+   "subscribe": 0,
+   "star": null,
+   "comment_count": 0,
+   "fastplay_hot": 22,
+   "kind": "休闲娱乐",
+   "event": "",
+   "tags": [
+    "剧情",
+    "休闲",
+    "像素"
+   ],
+   "link": "https://a.4399.cn/game-id-429790.html",
+   "boards": {},
+   "offboard": true
   },
   {
    "name": "罗小黑战记妖灵簿-情怀复活",
@@ -1116,10 +1292,26 @@
    "up": "",
    "blocked": "",
    "extra": "",
-   "matched": false,
+   "matched": true,
    "gid": "429821",
+   "game": "怕踢中学:末日防线-阿衰同人",
    "candidates": [],
-   "pending": true
+   "icon": "https://fs.img4399.com/ma/429821_logo2_bc63.jpg",
+   "download": 39,
+   "subscribe": 0,
+   "star": null,
+   "comment_count": 0,
+   "fastplay_hot": 37,
+   "kind": "策略游戏",
+   "event": "",
+   "tags": [
+    "像素",
+    "策略",
+    "末日"
+   ],
+   "link": "https://a.4399.cn/game-id-429821.html",
+   "boards": {},
+   "offboard": true
   },
   {
    "name": "深渊秘窟",
@@ -1127,10 +1319,26 @@
    "up": "",
    "blocked": "",
    "extra": "",
-   "matched": false,
+   "matched": true,
    "gid": "429894",
+   "game": "深渊秘窟-玩家自制版",
    "candidates": [],
-   "pending": true
+   "icon": "https://fs.img4399.com/ma/429894_logo2_1bb4.jpg",
+   "download": 9,
+   "subscribe": 0,
+   "star": null,
+   "comment_count": 0,
+   "fastplay_hot": 8,
+   "kind": "射击游戏",
+   "event": "",
+   "tags": [
+    "地牢",
+    "闯关",
+    "Roguelike"
+   ],
+   "link": "https://a.4399.cn/game-id-429894.html",
+   "boards": {},
+   "offboard": true
   },
   {
    "name": "孤岛浮城",
@@ -1340,11 +1548,11 @@
    "game": "武汉城市模拟器-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/430474_logo2_181f.jpg",
-   "download": 0,
+   "download": 2,
    "subscribe": 0,
    "star": null,
    "comment_count": 0,
-   "fastplay_hot": 0,
+   "fastplay_hot": 2,
    "kind": "休闲娱乐",
    "event": "",
    "tags": [
@@ -1485,6 +1693,17 @@
    "name": "拼豆乐园",
    "note": "B站：K_Drift｜暂无联系方式｜已屏蔽上海地区",
    "up": "K_Drift",
+   "blocked": "已屏蔽 上海地区",
+   "extra": "",
+   "matched": false,
+   "gid": "",
+   "candidates": [],
+   "pending": false
+  },
+  {
+   "name": "翻倍召唤师",
+   "note": "B站：蔡大叉｜暂无联系方式｜已屏蔽上海地区",
+   "up": "蔡大叉",
    "blocked": "已屏蔽 上海地区",
    "extra": "",
    "matched": false,
