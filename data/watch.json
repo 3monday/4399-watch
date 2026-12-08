@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "started_at": "2026-12-08 10:54:23",
+ "started_at": "2026-12-08 11:23:31",
  "boards": {
   "new": 203,
   "hot": 304,
@@ -17,10 +17,26 @@
    "up": "飞刀班长",
    "blocked": "已屏蔽 上海福建",
    "extra": "",
-   "matched": false,
+   "matched": true,
    "gid": "428836",
+   "game": "废狱捉迷藏-玩家自制版",
    "candidates": [],
-   "pending": true
+   "icon": "https://fs.img4399.com/ma/428836_logo2_de54.jpg",
+   "download": 100,
+   "subscribe": 0,
+   "star": null,
+   "comment_count": 0,
+   "fastplay_hot": 97,
+   "kind": "休闲娱乐",
+   "event": "",
+   "tags": [
+    "休闲",
+    "解压",
+    "治愈"
+   ],
+   "link": "https://a.4399.cn/game-id-428836.html",
+   "boards": {},
+   "offboard": true
   },
   {
    "name": "公理反击战",
@@ -28,26 +44,10 @@
    "up": "纯爱匈牙利",
    "blocked": "已屏蔽 上海湖南",
    "extra": "",
-   "matched": true,
+   "matched": false,
    "gid": "429124",
-   "game": "公理反击战-玩家自制版",
    "candidates": [],
-   "icon": "https://fs.img4399.com/ma/429124_logo2_2220.jpg",
-   "download": 47,
-   "subscribe": 0,
-   "star": null,
-   "comment_count": 0,
-   "fastplay_hot": 46,
-   "kind": "动作游戏",
-   "event": "",
-   "tags": [
-    "动作",
-    "横版",
-    "像素"
-   ],
-   "link": "https://a.4399.cn/game-id-429124.html",
-   "boards": {},
-   "offboard": true
+   "pending": true
   },
   {
    "name": "影之刃竹-竹节人侠客",
@@ -55,26 +55,10 @@
    "up": "迷之也非",
    "blocked": "已屏蔽 上海广东",
    "extra": "",
-   "matched": true,
+   "matched": false,
    "gid": "428981",
-   "game": "影之刃竹-竹节人侠客",
    "candidates": [],
-   "icon": "https://fs.img4399.com/ma/428981_logo2_291a.jpg",
-   "download": 43,
-   "subscribe": 0,
-   "star": null,
-   "comment_count": 0,
-   "fastplay_hot": 43,
-   "kind": "动作游戏",
-   "event": "",
-   "tags": [
-    "动作",
-    "3D",
-    "格斗"
-   ],
-   "link": "https://a.4399.cn/game-id-428981.html",
-   "boards": {},
-   "offboard": true
+   "pending": true
   },
   {
    "name": "弹幕深渊",
@@ -189,26 +173,10 @@
    "up": "永生徒QWQ",
    "blocked": "已屏蔽 上海、湖北地区",
    "extra": "",
-   "matched": true,
+   "matched": false,
    "gid": "428574",
-   "game": "赛博电玩厅-玩家自制版",
    "candidates": [],
-   "icon": "https://fs.img4399.com/ma/428574_logo2_86f6.jpg",
-   "download": 21,
-   "subscribe": 0,
-   "star": null,
-   "comment_count": 0,
-   "fastplay_hot": 20,
-   "kind": "休闲娱乐",
-   "event": "",
-   "tags": [
-    "像素",
-    "街机",
-    "休闲"
-   ],
-   "link": "https://a.4399.cn/game-id-428574.html",
-   "boards": {},
-   "offboard": true
+   "pending": true
   },
   {
    "name": "摸鱼大师",
@@ -285,10 +253,26 @@
    "up": "MARK__33",
    "blocked": "已屏蔽 上海、北京地区",
    "extra": "粉丝交流群：1109868155",
-   "matched": false,
+   "matched": true,
    "gid": "428363",
+   "game": "机战之王-玩家自制版",
    "candidates": [],
-   "pending": true
+   "icon": "https://fs.img4399.com/ma/428363_logo2_eb78.jpg",
+   "download": 44,
+   "subscribe": 0,
+   "star": null,
+   "comment_count": 0,
+   "fastplay_hot": 43,
+   "kind": "敏捷游戏",
+   "event": "",
+   "tags": [
+    "动作",
+    "模拟驾驶",
+    "休闲"
+   ],
+   "link": "https://a.4399.cn/game-id-428363.html",
+   "boards": {},
+   "offboard": true
   },
   {
    "name": "代号:系统冗余",
@@ -296,10 +280,26 @@
    "up": "小多多mmm",
    "blocked": "已屏蔽 上海、广东地区",
    "extra": "",
-   "matched": false,
+   "matched": true,
    "gid": "428732",
+   "game": "代号:系统冗余-玩家自制版",
    "candidates": [],
-   "pending": true
+   "icon": "https://fs.img4399.com/ma/428732_logo2_3e2e.jpg",
+   "download": 3,
+   "subscribe": 0,
+   "star": null,
+   "comment_count": 0,
+   "fastplay_hot": 3,
+   "kind": "冒险游戏",
+   "event": "",
+   "tags": [
+    "像素",
+    "冒险",
+    "末日"
+   ],
+   "link": "https://a.4399.cn/game-id-428732.html",
+   "boards": {},
+   "offboard": true
   },
   {
    "name": "三角洲曼德尔砖模拟器",
@@ -429,10 +429,26 @@
    "up": "MARK__33",
    "blocked": "已屏蔽 上海、北京地区",
    "extra": "粉丝交流群：1109868155",
-   "matched": false,
+   "matched": true,
    "gid": "428091",
+   "game": "钓鱼之王-玩家自制版",
    "candidates": [],
-   "pending": true
+   "icon": "https://fs.img4399.com/ma/428091_logo2_1631.jpg",
+   "download": 192,
+   "subscribe": 0,
+   "star": null,
+   "comment_count": 0,
+   "fastplay_hot": 169,
+   "kind": "休闲娱乐",
+   "event": "",
+   "tags": [
+    "休闲",
+    "增量",
+    "3D"
+   ],
+   "link": "https://a.4399.cn/game-id-428091.html",
+   "boards": {},
+   "offboard": true
   },
   {
    "name": "戴夫大战僵尸-玩家自制",
@@ -631,26 +647,10 @@
    "up": "摇润号",
    "blocked": "",
    "extra": "",
-   "matched": true,
+   "matched": false,
    "gid": "427531",
-   "game": "极寒末世模拟器-玩家自制版",
    "candidates": [],
-   "icon": "https://fs.img4399.com/ma/427531_logo2_683d.jpg",
-   "download": 91,
-   "subscribe": 0,
-   "star": null,
-   "comment_count": 0,
-   "fastplay_hot": 89,
-   "kind": "休闲娱乐",
-   "event": "",
-   "tags": [
-    "模拟经营",
-    "休闲",
-    "末日"
-   ],
-   "link": "https://a.4399.cn/game-id-427531.html",
-   "boards": {},
-   "offboard": true
+   "pending": true
   },
   {
    "name": "无畏契约每日商店",
@@ -786,10 +786,26 @@
    "up": "-会飞的蝈蝈-",
    "blocked": "已屏蔽（未说明地区）",
    "extra": "商务合作vx：guozijian866",
-   "matched": false,
+   "matched": true,
    "gid": "427396",
+   "game": "差不多电脑店-装机模拟器",
    "candidates": [],
-   "pending": true
+   "icon": "https://fs.img4399.com/ma/427396_logo2_858f.jpg",
+   "download": 50,
+   "subscribe": 0,
+   "star": null,
+   "comment_count": 0,
+   "fastplay_hot": 48,
+   "kind": "休闲娱乐",
+   "event": "",
+   "tags": [
+    "模拟器",
+    "休闲",
+    "DIY创造"
+   ],
+   "link": "https://a.4399.cn/game-id-427396.html",
+   "boards": {},
+   "offboard": true
   },
   {
    "name": "词条拼装大战2-玩家自制版",
@@ -853,10 +869,26 @@
    "up": "欧了么哒",
    "blocked": "",
    "extra": "",
-   "matched": false,
+   "matched": true,
    "gid": "427217",
+   "game": "奶龙非凡之爱-玩家自制版",
    "candidates": [],
-   "pending": true
+   "icon": "https://fs.img4399.com/ma/427217_logo2_5663.jpg",
+   "download": 80,
+   "subscribe": 0,
+   "star": null,
+   "comment_count": 0,
+   "fastplay_hot": 76,
+   "kind": "休闲娱乐",
+   "event": "",
+   "tags": [
+    "休闲",
+    "点击",
+    "养成"
+   ],
+   "link": "https://a.4399.cn/game-id-427217.html",
+   "boards": {},
+   "offboard": true
   },
   {
    "name": "植物大战僵尸杂交版·卡牌冒险-潜艇伟伟迷新作",
@@ -1084,26 +1116,10 @@
    "up": "",
    "blocked": "",
    "extra": "",
-   "matched": true,
+   "matched": false,
    "gid": "429821",
-   "game": "怕踢中学:末日防线-阿衰同人",
    "candidates": [],
-   "icon": "https://fs.img4399.com/ma/429821_logo2_bc63.jpg",
-   "download": 39,
-   "subscribe": 0,
-   "star": null,
-   "comment_count": 0,
-   "fastplay_hot": 37,
-   "kind": "策略游戏",
-   "event": "",
-   "tags": [
-    "像素",
-    "策略",
-    "末日"
-   ],
-   "link": "https://a.4399.cn/game-id-429821.html",
-   "boards": {},
-   "offboard": true
+   "pending": true
   },
   {
    "name": "深渊秘窟",
@@ -1459,6 +1475,17 @@
    "note": "B站：网友爱顺坤",
    "up": "网友爱顺坤",
    "blocked": "",
+   "extra": "",
+   "matched": false,
+   "gid": "",
+   "candidates": [],
+   "pending": false
+  },
+  {
+   "name": "拼豆乐园",
+   "note": "B站：K_Drift｜暂无联系方式｜已屏蔽上海地区",
+   "up": "K_Drift",
+   "blocked": "已屏蔽 上海地区",
    "extra": "",
    "matched": false,
    "gid": "",
