@@ -1,15 +1,15 @@
 {
  "date": "2026-12-11",
- "started_at": "2026-12-11 14:44:33",
+ "started_at": "2026-12-11 14:47:25",
  "boards": {
-  "new": 180,
+  "new": 182,
   "hot": 300,
-  "all": 300,
-  "erci": 254,
-  "subscribe": 271,
+  "all": 318,
+  "erci": 246,
+  "subscribe": 272,
   "h5": 300
  },
- "total_unique": 1247,
+ "total_unique": 1242,
  "items": [
   {
    "name": "废狱捉迷藏",
@@ -144,7 +144,7 @@
    ],
    "link": "https://a.4399.cn/game-id-428960.html",
    "boards": {
-    "new": 131
+    "new": 125
    },
    "offboard": false
   },
@@ -200,7 +200,7 @@
    ],
    "link": "https://a.4399.cn/game-id-428765.html",
    "boards": {
-    "new": 62
+    "new": 61
    },
    "offboard": false
   },
@@ -249,25 +249,27 @@
    "blocked": "已屏蔽 上海地区",
    "extra": "",
    "matched": true,
-   "gid": "239028",
-   "game": "摸鱼大师",
+   "gid": "428573",
+   "game": "摸鱼大师-鱼塘模拟器",
    "candidates": [],
-   "icon": "https://fs.img4399.com/ma/239028_logo2_7bc1.jpg",
-   "download": 26843,
+   "icon": "https://fs.img4399.com/ma/428573_logo2_cce0.jpg",
+   "download": 77,
    "subscribe": 0,
-   "star": null,
-   "comment_count": 0,
-   "fastplay_hot": 23337,
-   "kind": "休闲娱乐",
+   "star": "6",
+   "comment_count": 2,
+   "fastplay_hot": 77,
+   "kind": "休闲",
    "event": "",
    "tags": [
-    "解压",
-    "放置",
-    "点击"
+    "卡通",
+    "模拟经营",
+    "休闲"
    ],
-   "link": "https://a.4399.cn/game-id-239028.html",
-   "boards": {},
-   "offboard": true
+   "link": "https://a.4399.cn/game-id-428573.html",
+   "boards": {
+    "new": 178
+   },
+   "offboard": false
   },
   {
    "name": "三角洲干员大乱斗",
@@ -294,7 +296,7 @@
    ],
    "link": "https://a.4399.cn/game-id-428516.html",
    "boards": {
-    "new": 69
+    "new": 68
    },
    "offboard": false
   },
@@ -323,7 +325,7 @@
    ],
    "link": "https://a.4399.cn/game-id-428385.html",
    "boards": {
-    "new": 91
+    "new": 92
    },
    "offboard": false
   },
@@ -423,11 +425,11 @@
    "game": "三角洲红皮抽奖模拟器-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/428142_logo2_2ef5.jpg",
-   "download": 102229,
+   "download": 102237,
    "subscribe": 0,
    "star": 7.4,
    "comment_count": 56,
-   "fastplay_hot": 100264,
+   "fastplay_hot": 100271,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -439,7 +441,7 @@
    "boards": {
     "new": 2,
     "hot": 13,
-    "all": 18
+    "all": 316
    },
    "offboard": false
   },
@@ -454,11 +456,11 @@
    "game": "嘉豪模拟器-威龙过二员",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/428097_logo2_4a58.jpg",
-   "download": 30425,
+   "download": 30427,
    "subscribe": 0,
    "star": 5.2,
    "comment_count": 63,
-   "fastplay_hot": 29591,
+   "fastplay_hot": 29593,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -565,8 +567,8 @@
    "link": "https://a.4399.cn/game-id-427907.html",
    "boards": {
     "new": 22,
-    "hot": 121,
-    "all": 250
+    "hot": 120,
+    "all": 248
    },
    "offboard": false
   },
@@ -595,7 +597,7 @@
    ],
    "link": "https://a.4399.cn/game-id-427886.html",
    "boards": {
-    "new": 146
+    "new": 148
    },
    "offboard": false
   },
@@ -651,7 +653,7 @@
    ],
    "link": "https://a.4399.cn/game-id-427721.html",
    "boards": {
-    "new": 148
+    "new": 150
    },
    "offboard": false
   },
@@ -680,7 +682,7 @@
    ],
    "link": "https://a.4399.cn/game-id-427719.html",
    "boards": {
-    "new": 159
+    "new": 156
    },
    "offboard": false
   },
@@ -709,7 +711,7 @@
    ],
    "link": "https://a.4399.cn/game-id-427485.html",
    "boards": {
-    "new": 168
+    "new": 170
    },
    "offboard": false
   },
@@ -816,7 +818,7 @@
    ],
    "link": "https://a.4399.cn/game-id-429229.html",
    "boards": {
-    "new": 67
+    "new": 70
    },
    "offboard": false
   },
@@ -831,11 +833,11 @@
    "game": "花光100亿哈夫币-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/429235_logo2_fd0b.jpg",
-   "download": 3565,
+   "download": 3566,
    "subscribe": 0,
    "star": "6",
    "comment_count": 2,
-   "fastplay_hot": 3513,
+   "fastplay_hot": 3514,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -1153,7 +1155,7 @@
    ],
    "link": "https://a.4399.cn/game-id-429451.html",
    "boards": {
-    "new": 143
+    "new": 141
    },
    "offboard": false
   },
@@ -1209,7 +1211,7 @@
    ],
    "link": "https://a.4399.cn/game-id-429597.html",
    "boards": {
-    "new": 100
+    "new": 103
    },
    "offboard": false
   },
@@ -1238,7 +1240,7 @@
    ],
    "link": "https://a.4399.cn/game-id-429705.html",
    "boards": {
-    "new": 137
+    "new": 129
    },
    "offboard": false
   },
@@ -1386,7 +1388,7 @@
    ],
    "link": "https://a.4399.cn/game-id-429928.html",
    "boards": {
-    "new": 49
+    "new": 51
    },
    "offboard": false
   },
@@ -1415,7 +1417,7 @@
    ],
    "link": "https://a.4399.cn/game-id-429898.html",
    "boards": {
-    "new": 87
+    "new": 88
    },
    "offboard": false
   },
@@ -1470,11 +1472,11 @@
    "game": "乌鲁鲁堵桥-航天堵桥模拟器",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/430177_logo2_46f3.jpg",
-   "download": 2633,
+   "download": 2634,
    "subscribe": 0,
    "star": "6",
    "comment_count": 2,
-   "fastplay_hot": 2605,
+   "fastplay_hot": 2606,
    "kind": "射击",
    "event": "",
    "tags": [
@@ -1485,7 +1487,7 @@
    "link": "https://a.4399.cn/game-id-430177.html",
    "boards": {
     "new": 6,
-    "hot": 107
+    "hot": 105
    },
    "offboard": false
   },
@@ -1514,7 +1516,7 @@
    ],
    "link": "https://a.4399.cn/game-id-430189.html",
    "boards": {
-    "new": 98
+    "new": 91
    },
    "offboard": false
   },
@@ -1554,7 +1556,7 @@
    ],
    "link": "https://a.4399.cn/game-id-430474.html",
    "boards": {
-    "new": 139
+    "new": 140
    },
    "offboard": false
   },
@@ -1637,7 +1639,7 @@
    ],
    "link": "https://a.4399.cn/game-id-430324.html",
    "boards": {
-    "new": 120
+    "new": 136
    },
    "offboard": false
   },
@@ -1728,7 +1730,7 @@
    ],
    "link": "https://a.4399.cn/game-id-430546.html",
    "boards": {
-    "new": 78
+    "new": 81
    },
    "offboard": false
   },
@@ -1757,7 +1759,7 @@
    ],
    "link": "https://a.4399.cn/game-id-430595.html",
    "boards": {
-    "new": 59
+    "new": 58
    },
    "offboard": false
   },
@@ -1786,9 +1788,116 @@
    ],
    "link": "https://a.4399.cn/game-id-430944.html",
    "boards": {
-    "new": 102
+    "new": 146
    },
    "offboard": false
+  },
+  {
+   "name": "完蛋!我被考研名师包围了!",
+   "note": "B站：Git源宝｜已屏蔽 上海、陕西地区｜商务：dw5449",
+   "up": "Git源宝",
+   "blocked": "已屏蔽 上海、陕西地区",
+   "extra": "商务：dw5449",
+   "matched": true,
+   "gid": "431030",
+   "game": "完蛋!我被考研名师包围了!-玩家自制版",
+   "candidates": [],
+   "icon": "https://fs.img4399.com/ma/431030_logo2_6fff.jpg",
+   "download": 0,
+   "subscribe": 0,
+   "star": null,
+   "comment_count": 0,
+   "fastplay_hot": 0,
+   "kind": "休闲娱乐",
+   "event": "",
+   "tags": [
+    "galgame",
+    "角色扮演",
+    "剧情"
+   ],
+   "link": "https://a.4399.cn/game-id-431030.html",
+   "boards": {},
+   "offboard": true
+  },
+  {
+   "name": "航司企划",
+   "note": "B站：抄入成｜已屏蔽 上海、浙江地区｜官方QQ交流群：1108860663｜官方QQ交流2群：965840157",
+   "up": "抄入成",
+   "blocked": "已屏蔽 上海、浙江地区",
+   "extra": "官方QQ交流群：1108860663｜官方QQ交流2群：965840157",
+   "matched": true,
+   "gid": "430994",
+   "game": "航司企划-玩家自制版",
+   "candidates": [],
+   "icon": "https://fs.img4399.com/ma/430994_logo2_0813.jpg",
+   "download": 4,
+   "subscribe": 0,
+   "star": "6",
+   "comment_count": 0,
+   "fastplay_hot": 4,
+   "kind": "休闲",
+   "event": "15:00试玩上线",
+   "tags": [
+    "模拟经营",
+    "休闲",
+    "养成"
+   ],
+   "link": "https://a.4399.cn/game-id-430994.html",
+   "boards": {
+    "new": 132
+   },
+   "offboard": false
+  },
+  {
+   "name": "削一吨土豆",
+   "note": "B站：叫我mdd｜已屏蔽 上海、甘肃地区",
+   "up": "叫我mdd",
+   "blocked": "已屏蔽 上海、甘肃地区",
+   "extra": "",
+   "matched": true,
+   "gid": "430968",
+   "game": "削一吨土豆-玩家自制版",
+   "candidates": [],
+   "icon": "https://fs.img4399.com/ma/430968_logo2_02a2.jpg",
+   "download": 9,
+   "subscribe": 0,
+   "star": "6",
+   "comment_count": 0,
+   "fastplay_hot": 9,
+   "kind": "休闲",
+   "event": "14:00试玩上线",
+   "tags": [
+    "休闲",
+    "点击",
+    "解压"
+   ],
+   "link": "https://a.4399.cn/game-id-430968.html",
+   "boards": {
+    "new": 95
+   },
+   "offboard": false
+  },
+  {
+   "name": "霜线零区",
+   "note": "B站：无所不能的咲夜｜已屏蔽 上海地区｜群扣扣：1139355139",
+   "up": "无所不能的咲夜",
+   "blocked": "已屏蔽 上海地区",
+   "extra": "群扣扣：1139355139",
+   "matched": false,
+   "gid": "",
+   "candidates": [],
+   "pending": false
+  },
+  {
+   "name": "植物大战僵尸:无限成长沙盒",
+   "note": "B站：赛博村支书｜粉丝群：1004164137",
+   "up": "赛博村支书",
+   "blocked": "",
+   "extra": "粉丝群：1004164137",
+   "matched": false,
+   "gid": "",
+   "candidates": [],
+   "pending": false
   }
  ]
 }
