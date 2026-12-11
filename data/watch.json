@@ -1,15 +1,15 @@
 {
  "date": "2026-12-11",
- "started_at": "2026-12-11 15:54:31",
+ "started_at": "2026-12-11 16:09:27",
  "boards": {
   "new": 184,
-  "hot": 318,
+  "hot": 300,
   "all": 300,
   "erci": 254,
   "subscribe": 272,
-  "h5": 300
+  "h5": 309
  },
- "total_unique": 1252,
+ "total_unique": 1240,
  "items": [
   {
    "name": "废狱捉迷藏",
@@ -186,11 +186,11 @@
    "game": "根本没有这么愤怒的小鸟-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/428765_logo2_efd7.jpg",
-   "download": 279,
+   "download": 280,
    "subscribe": 0,
    "star": "6",
    "comment_count": 0,
-   "fastplay_hot": 268,
+   "fastplay_hot": 269,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -394,11 +394,11 @@
    "game": "三角洲曼德尔砖模拟器-无限抽枪皮",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/428331_logo2_107a.jpg",
-   "download": 9564,
+   "download": 9576,
    "subscribe": 0,
    "star": "6",
    "comment_count": 4,
-   "fastplay_hot": 9402,
+   "fastplay_hot": 9414,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -409,7 +409,7 @@
    "link": "https://a.4399.cn/game-id-428331.html",
    "boards": {
     "new": 9,
-    "hot": 59,
+    "hot": 60,
     "all": 151
    },
    "offboard": false
@@ -425,11 +425,11 @@
    "game": "三角洲红皮抽奖模拟器-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/428142_logo2_2ef5.jpg",
-   "download": 102463,
+   "download": 102499,
    "subscribe": 0,
    "star": 7.4,
    "comment_count": 56,
-   "fastplay_hot": 100489,
+   "fastplay_hot": 100522,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -440,7 +440,7 @@
    "link": "https://a.4399.cn/game-id-428142.html",
    "boards": {
     "new": 2,
-    "hot": 311,
+    "hot": 13,
     "all": 18
    },
    "offboard": false
@@ -456,11 +456,11 @@
    "game": "嘉豪模拟器-威龙过二员",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/428097_logo2_4a58.jpg",
-   "download": 30481,
+   "download": 30498,
    "subscribe": 0,
    "star": 5.2,
    "comment_count": 63,
-   "fastplay_hot": 29644,
+   "fastplay_hot": 29659,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -552,11 +552,11 @@
    "game": "三角洲锻刀模拟器-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/427907_logo2_54e9.jpg",
-   "download": 5392,
+   "download": 5395,
    "subscribe": 0,
    "star": "6",
    "comment_count": 1,
-   "fastplay_hot": 5331,
+   "fastplay_hot": 5334,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -567,7 +567,7 @@
    "link": "https://a.4399.cn/game-id-427907.html",
    "boards": {
     "new": 22,
-    "hot": 116,
+    "hot": 117,
     "all": 250
    },
    "offboard": false
@@ -583,11 +583,11 @@
    "game": "测测你能娶到哪个神人-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/427886_logo2_57a4.jpg",
-   "download": 408,
+   "download": 409,
    "subscribe": 0,
    "star": "6",
    "comment_count": 1,
-   "fastplay_hot": 398,
+   "fastplay_hot": 399,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -833,11 +833,11 @@
    "game": "花光100亿哈夫币-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/429235_logo2_fd0b.jpg",
-   "download": 3573,
+   "download": 3574,
    "subscribe": 0,
    "star": "6",
    "comment_count": 2,
-   "fastplay_hot": 3521,
+   "fastplay_hot": 3522,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -848,7 +848,7 @@
    "link": "https://a.4399.cn/game-id-429235.html",
    "boards": {
     "new": 23,
-    "hot": 171
+    "hot": 173
    },
    "offboard": false
   },
@@ -863,11 +863,11 @@
    "game": "你的世界-MC斗蛐蛐",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/429154_logo2_5dff.jpg",
-   "download": 336,
+   "download": 337,
    "subscribe": 0,
    "star": null,
    "comment_count": 0,
-   "fastplay_hot": 320,
+   "fastplay_hot": 321,
    "kind": "策略游戏",
    "event": "",
    "tags": [
@@ -1490,11 +1490,11 @@
    "game": "乌鲁鲁堵桥-航天堵桥模拟器",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/430177_logo2_46f3.jpg",
-   "download": 2680,
+   "download": 2694,
    "subscribe": 0,
    "star": "6",
    "comment_count": 2,
-   "fastplay_hot": 2650,
+   "fastplay_hot": 2663,
    "kind": "射击",
    "event": "",
    "tags": [
@@ -1505,7 +1505,7 @@
    "link": "https://a.4399.cn/game-id-430177.html",
    "boards": {
     "new": 6,
-    "hot": 101
+    "hot": 102
    },
    "offboard": false
   },
@@ -2049,6 +2049,17 @@
    "up": "果汁猫meme",
    "blocked": "已屏蔽 上海、广东地区",
    "extra": "商务合作：xhqy003",
+   "matched": false,
+   "gid": "",
+   "candidates": [],
+   "pending": false
+  },
+  {
+   "name": "无限跃迁之火力无限",
+   "note": "B站：欧了么哒｜已屏蔽 上海、湖南",
+   "up": "欧了么哒",
+   "blocked": "已屏蔽 上海、湖南",
+   "extra": "",
    "matched": false,
    "gid": "",
    "candidates": [],
