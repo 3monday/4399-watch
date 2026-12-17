@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "started_at": "2026-12-17 16:39:44",
+ "started_at": "2026-12-17 16:41:33",
  "boards": {
   "new": 191,
   "hot": 300,
@@ -2480,6 +2480,17 @@
     "new": 182
    },
    "offboard": false
+  },
+  {
+   "name": "新宿之乱",
+   "note": "B站：安果发大财｜已屏蔽 上海、新疆地区",
+   "up": "安果发大财",
+   "blocked": "已屏蔽 上海、新疆地区",
+   "extra": "",
+   "matched": false,
+   "gid": "",
+   "candidates": [],
+   "pending": false
   }
  ]
 }
