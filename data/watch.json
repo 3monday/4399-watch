@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "started_at": "2026-12-17 16:41:33",
+ "started_at": "2026-12-17 17:14:47",
  "boards": {
   "new": 191,
   "hot": 300,
@@ -640,11 +640,11 @@
    "game": "膨胀的奶娃-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/427721_logo2_70ff.jpg",
-   "download": 537,
+   "download": 538,
    "subscribe": 0,
    "star": null,
    "comment_count": 0,
-   "fastplay_hot": 530,
+   "fastplay_hot": 531,
    "kind": "休闲娱乐",
    "event": "",
    "tags": [
@@ -928,11 +928,11 @@
    "game": "词条拼装大战2-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/427358_logo2_b9e9.jpg",
-   "download": 147,
+   "download": 149,
    "subscribe": 0,
    "star": null,
    "comment_count": 0,
-   "fastplay_hot": 144,
+   "fastplay_hot": 146,
    "kind": "策略游戏",
    "event": "",
    "tags": [
@@ -1197,11 +1197,11 @@
    "game": "三角洲钓鱼模拟器-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/429597_logo2_be4c.jpg",
-   "download": 381,
+   "download": 382,
    "subscribe": 0,
    "star": null,
    "comment_count": 0,
-   "fastplay_hot": 365,
+   "fastplay_hot": 366,
    "kind": "休闲娱乐",
    "event": "",
    "tags": [
@@ -1253,11 +1253,11 @@
    "game": "手机QQ2010:诺基亚里的秘密",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/429790_logo2_3083.jpg",
-   "download": 34,
+   "download": 35,
    "subscribe": 0,
    "star": null,
    "comment_count": 0,
-   "fastplay_hot": 34,
+   "fastplay_hot": 35,
    "kind": "休闲娱乐",
    "event": "",
    "tags": [
@@ -2105,11 +2105,11 @@
    "game": "拇指父辈的酒诡-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/431279_logo2_e7c3.jpg",
-   "download": 10,
+   "download": 11,
    "subscribe": 0,
    "star": null,
    "comment_count": 0,
-   "fastplay_hot": 9,
+   "fastplay_hot": 10,
    "kind": "休闲娱乐",
    "event": "",
    "tags": [
@@ -2487,10 +2487,26 @@
    "up": "安果发大财",
    "blocked": "已屏蔽 上海、新疆地区",
    "extra": "",
-   "matched": false,
-   "gid": "",
+   "matched": true,
+   "gid": "432067",
+   "game": "新宿之乱-玩家自制版",
    "candidates": [],
-   "pending": false
+   "icon": "https://fs.img4399.com/ma/432067_logo2_15e5.jpg",
+   "download": 1,
+   "subscribe": 0,
+   "star": null,
+   "comment_count": 0,
+   "fastplay_hot": 1,
+   "kind": "动作游戏",
+   "event": "",
+   "tags": [
+    "动作",
+    "动漫",
+    "格斗"
+   ],
+   "link": "https://a.4399.cn/game-id-432067.html",
+   "boards": {},
+   "offboard": true
   }
  ]
 }
