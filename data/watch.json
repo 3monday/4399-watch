@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "started_at": "2026-12-18 16:02:47",
+ "started_at": "2026-12-18 16:04:44",
  "boards": {
   "new": 192,
   "hot": 300,
@@ -2588,6 +2588,17 @@
    "link": "https://a.4399.cn/game-id-432194.html",
    "boards": {},
    "offboard": true
+  },
+  {
+   "name": "禁咒之上",
+   "note": "B站：桃天帝不差｜已屏蔽 上海地区｜这个之前要过授权了 应该有联系方式",
+   "up": "桃天帝不差",
+   "blocked": "已屏蔽 上海地区",
+   "extra": "",
+   "matched": false,
+   "gid": "",
+   "candidates": [],
+   "pending": false
   }
  ]
 }
