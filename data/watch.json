@@ -1,15 +1,15 @@
 {
  "date": "2026-12-21",
- "started_at": "2026-12-21 11:23:39",
+ "started_at": "2026-12-21 11:25:55",
  "boards": {
   "new": 192,
   "hot": 300,
   "all": 300,
   "erci": 253,
   "subscribe": 271,
-  "h5": 312
+  "h5": 300
  },
- "total_unique": 1259,
+ "total_unique": 1267,
  "items": [
   {
    "name": "废狱捉迷藏",
@@ -423,11 +423,11 @@
    "game": "三角洲红皮抽奖模拟器-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/428142_logo2_2ef5.jpg",
-   "download": 156907,
+   "download": 156913,
    "subscribe": 0,
    "star": 7.9,
    "comment_count": 71,
-   "fastplay_hot": 152857,
+   "fastplay_hot": 152863,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -458,7 +458,7 @@
    "subscribe": 0,
    "star": 5,
    "comment_count": 104,
-   "fastplay_hot": 62088,
+   "fastplay_hot": 62089,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -1455,11 +1455,11 @@
    "game": "乌鲁鲁堵桥-航天堵桥模拟器",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/430177_logo2_46f3.jpg",
-   "download": 22117,
+   "download": 22118,
    "subscribe": 0,
    "star": 6.5,
    "comment_count": 12,
-   "fastplay_hot": 21878,
+   "fastplay_hot": 21879,
    "kind": "射击",
    "event": "",
    "tags": [
@@ -2081,11 +2081,11 @@
    "game": "假面激斗-2D横版格斗",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/431283_logo2_82a1.jpg",
-   "download": 328,
+   "download": 329,
    "subscribe": 0,
    "star": "6",
    "comment_count": 0,
-   "fastplay_hot": 316,
+   "fastplay_hot": 317,
    "kind": "动作",
    "event": "",
    "tags": [
@@ -2490,11 +2490,11 @@
    "game": "新宿之乱-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/432067_logo2_15e5.jpg",
-   "download": 307,
+   "download": 308,
    "subscribe": 0,
    "star": "6",
    "comment_count": 0,
-   "fastplay_hot": 298,
+   "fastplay_hot": 299,
    "kind": "动作",
    "event": "",
    "tags": [
