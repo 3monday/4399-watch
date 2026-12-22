@@ -1,15 +1,15 @@
 {
- "date": "2026-12-21",
- "started_at": "2026-12-21 14:23:07",
+ "date": "2026-12-22",
+ "started_at": "2026-12-22 09:51:11",
  "boards": {
-  "new": 196,
+  "new": 195,
   "hot": 300,
   "all": 300,
-  "erci": 248,
+  "erci": 264,
   "subscribe": 271,
-  "h5": 318
+  "h5": 300
  },
- "total_unique": 1264,
+ "total_unique": 1278,
  "items": [
   {
    "name": "废狱捉迷藏",
@@ -22,11 +22,11 @@
    "game": "废狱捉迷藏-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/428836_logo2_de54.jpg",
-   "download": 163,
+   "download": 165,
    "subscribe": 0,
    "star": null,
    "comment_count": 0,
-   "fastplay_hot": 156,
+   "fastplay_hot": 158,
    "kind": "休闲娱乐",
    "event": "",
    "tags": [
@@ -130,11 +130,11 @@
    "game": "不小心成为了国王2-攻城略地模拟器",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/428960_logo2_1aa2.jpg",
-   "download": 607,
+   "download": 647,
    "subscribe": 0,
    "star": "6",
    "comment_count": 1,
-   "fastplay_hot": 496,
+   "fastplay_hot": 530,
    "kind": "策略",
    "event": "",
    "tags": [
@@ -144,7 +144,7 @@
    ],
    "link": "https://a.4399.cn/game-id-428960.html",
    "boards": {
-    "new": 90
+    "new": 76
    },
    "offboard": false
   },
@@ -186,11 +186,11 @@
    "game": "根本没有这么愤怒的小鸟-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/428765_logo2_efd7.jpg",
-   "download": 750,
+   "download": 776,
    "subscribe": 0,
    "star": "6",
    "comment_count": 1,
-   "fastplay_hot": 731,
+   "fastplay_hot": 755,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -200,7 +200,7 @@
    ],
    "link": "https://a.4399.cn/game-id-428765.html",
    "boards": {
-    "new": 108
+    "new": 86
    },
    "offboard": false
   },
@@ -253,11 +253,11 @@
    "game": "摸鱼大师",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/239028_logo2_7bc1.jpg",
-   "download": 26892,
+   "download": 26894,
    "subscribe": 0,
    "star": null,
    "comment_count": 0,
-   "fastplay_hot": 23376,
+   "fastplay_hot": 23377,
    "kind": "休闲娱乐",
    "event": "",
    "tags": [
@@ -280,11 +280,11 @@
    "game": "三角洲干员大乱斗-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/428516_logo2_96cb.jpg",
-   "download": 2450,
+   "download": 2506,
    "subscribe": 0,
    "star": "6",
    "comment_count": 2,
-   "fastplay_hot": 2378,
+   "fastplay_hot": 2433,
    "kind": "动作",
    "event": "",
    "tags": [
@@ -294,7 +294,7 @@
    ],
    "link": "https://a.4399.cn/game-id-428516.html",
    "boards": {
-    "new": 53
+    "new": 63
    },
    "offboard": false
   },
@@ -309,11 +309,11 @@
    "game": "三角洲灰线行动-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/428385_logo2_c5f9.jpg",
-   "download": 1246,
+   "download": 1250,
    "subscribe": 0,
    "star": "6",
    "comment_count": 0,
-   "fastplay_hot": 1208,
+   "fastplay_hot": 1212,
    "kind": "射击",
    "event": "",
    "tags": [
@@ -323,7 +323,7 @@
    ],
    "link": "https://a.4399.cn/game-id-428385.html",
    "boards": {
-    "new": 118
+    "new": 157
    },
    "offboard": false
   },
@@ -338,11 +338,11 @@
    "game": "机战之王-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/428363_logo2_eb78.jpg",
-   "download": 62,
+   "download": 64,
    "subscribe": 0,
    "star": null,
    "comment_count": 0,
-   "fastplay_hot": 61,
+   "fastplay_hot": 63,
    "kind": "敏捷游戏",
    "event": "",
    "tags": [
@@ -392,11 +392,11 @@
    "game": "三角洲曼德尔砖模拟器-无限抽枪皮",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/428331_logo2_107a.jpg",
-   "download": 19592,
+   "download": 19943,
    "subscribe": 0,
    "star": "6",
    "comment_count": 4,
-   "fastplay_hot": 19223,
+   "fastplay_hot": 19565,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -406,8 +406,8 @@
    ],
    "link": "https://a.4399.cn/game-id-428331.html",
    "boards": {
-    "new": 13,
-    "hot": 64,
+    "new": 15,
+    "hot": 66,
     "all": 95
    },
    "offboard": false
@@ -423,11 +423,11 @@
    "game": "三角洲红皮抽奖模拟器-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/428142_logo2_2ef5.jpg",
-   "download": 157156,
+   "download": 158971,
    "subscribe": 0,
    "star": 7.9,
    "comment_count": 71,
-   "fastplay_hot": 153098,
+   "fastplay_hot": 154857,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -437,7 +437,7 @@
    ],
    "link": "https://a.4399.cn/game-id-428142.html",
    "boards": {
-    "new": 2,
+    "new": 3,
     "hot": 15,
     "all": 10
    },
@@ -454,11 +454,11 @@
    "game": "嘉豪模拟器-威龙过二员",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/428097_logo2_4a58.jpg",
-   "download": 64470,
+   "download": 65613,
    "subscribe": 0,
-   "star": 5,
-   "comment_count": 104,
-   "fastplay_hot": 62267,
+   "star": 5.1,
+   "comment_count": 107,
+   "fastplay_hot": 63355,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -468,8 +468,8 @@
    ],
    "link": "https://a.4399.cn/game-id-428097.html",
    "boards": {
-    "new": 3,
-    "hot": 26,
+    "new": 5,
+    "hot": 27,
     "all": 29
    },
    "offboard": false
@@ -485,11 +485,11 @@
    "game": "指数之拳-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/428096_logo2_9321.jpg",
-   "download": 757,
+   "download": 764,
    "subscribe": 0,
    "star": "6",
    "comment_count": 1,
-   "fastplay_hot": 721,
+   "fastplay_hot": 728,
    "kind": "动作",
    "event": "",
    "tags": [
@@ -499,7 +499,7 @@
    ],
    "link": "https://a.4399.cn/game-id-428096.html",
    "boards": {
-    "new": 162
+    "new": 180
    },
    "offboard": false
   },
@@ -514,11 +514,11 @@
    "game": "钓鱼之王-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/428091_logo2_1631.jpg",
-   "download": 232,
+   "download": 236,
    "subscribe": 0,
    "star": null,
    "comment_count": 0,
-   "fastplay_hot": 207,
+   "fastplay_hot": 211,
    "kind": "休闲娱乐",
    "event": "",
    "tags": [
@@ -552,11 +552,11 @@
    "game": "三角洲锻刀模拟器-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/427907_logo2_54e9.jpg",
-   "download": 10217,
+   "download": 10326,
    "subscribe": 0,
    "star": "6",
    "comment_count": 1,
-   "fastplay_hot": 10099,
+   "fastplay_hot": 10206,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -566,9 +566,9 @@
    ],
    "link": "https://a.4399.cn/game-id-427907.html",
    "boards": {
-    "new": 24,
-    "hot": 139,
-    "all": 153
+    "new": 34,
+    "hot": 147,
+    "all": 155
    },
    "offboard": false
   },
@@ -583,11 +583,11 @@
    "game": "测测你能娶到哪个神人-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/427886_logo2_57a4.jpg",
-   "download": 756,
+   "download": 769,
    "subscribe": 0,
    "star": "6",
    "comment_count": 2,
-   "fastplay_hot": 739,
+   "fastplay_hot": 751,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -597,7 +597,7 @@
    ],
    "link": "https://a.4399.cn/game-id-427886.html",
    "boards": {
-    "new": 142
+    "new": 130
    },
    "offboard": false
   },
@@ -639,11 +639,11 @@
    "game": "膨胀的奶娃-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/427721_logo2_70ff.jpg",
-   "download": 559,
+   "download": 561,
    "subscribe": 0,
    "star": null,
    "comment_count": 0,
-   "fastplay_hot": 552,
+   "fastplay_hot": 554,
    "kind": "休闲娱乐",
    "event": "",
    "tags": [
@@ -666,11 +666,11 @@
    "game": "咒术回战·跳一跳-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/427719_logo2_8453.jpg",
-   "download": 870,
+   "download": 872,
    "subscribe": 0,
    "star": "6",
    "comment_count": 1,
-   "fastplay_hot": 847,
+   "fastplay_hot": 849,
    "kind": "敏捷",
    "event": "",
    "tags": [
@@ -680,7 +680,7 @@
    ],
    "link": "https://a.4399.cn/game-id-427719.html",
    "boards": {
-    "new": 170
+    "new": 184
    },
    "offboard": false
   },
@@ -695,11 +695,11 @@
    "game": "战地指挥官-情怀复活",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/427485_logo2_9b80.jpg",
-   "download": 320,
+   "download": 328,
    "subscribe": 0,
    "star": "6",
    "comment_count": 1,
-   "fastplay_hot": 149,
+   "fastplay_hot": 155,
    "kind": "策略",
    "event": "",
    "tags": [
@@ -709,7 +709,7 @@
    ],
    "link": "https://a.4399.cn/game-id-427485.html",
    "boards": {
-    "new": 182
+    "new": 150
    },
    "offboard": false
   },
@@ -773,11 +773,11 @@
    "game": "无畏契约每日商店-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/427511_logo2_b3a0.jpg",
-   "download": 1435,
+   "download": 1565,
    "subscribe": 0,
    "star": "6",
    "comment_count": 0,
-   "fastplay_hot": 1416,
+   "fastplay_hot": 1546,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -787,7 +787,7 @@
    ],
    "link": "https://a.4399.cn/game-id-427511.html",
    "boards": {
-    "new": 67
+    "new": 35
    },
    "offboard": false
   },
@@ -802,11 +802,11 @@
    "game": "三角洲合成大红-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/429229_logo2_d475.jpg",
-   "download": 1389,
+   "download": 1396,
    "subscribe": 0,
    "star": "6",
    "comment_count": 1,
-   "fastplay_hot": 1352,
+   "fastplay_hot": 1359,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -816,7 +816,7 @@
    ],
    "link": "https://a.4399.cn/game-id-429229.html",
    "boards": {
-    "new": 103
+    "new": 138
    },
    "offboard": false
   },
@@ -831,11 +831,11 @@
    "game": "花光100亿哈夫币-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/429235_logo2_fd0b.jpg",
-   "download": 19671,
+   "download": 20320,
    "subscribe": 0,
    "star": "6",
    "comment_count": 6,
-   "fastplay_hot": 19441,
+   "fastplay_hot": 20073,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -845,8 +845,8 @@
    ],
    "link": "https://a.4399.cn/game-id-429235.html",
    "boards": {
-    "new": 8,
-    "hot": 33,
+    "new": 11,
+    "hot": 35,
     "all": 94
    },
    "offboard": false
@@ -862,11 +862,11 @@
    "game": "你的世界-MC斗蛐蛐",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/429154_logo2_5dff.jpg",
-   "download": 399,
+   "download": 400,
    "subscribe": 0,
    "star": null,
    "comment_count": 0,
-   "fastplay_hot": 376,
+   "fastplay_hot": 377,
    "kind": "策略游戏",
    "event": "",
    "tags": [
@@ -927,11 +927,11 @@
    "game": "词条拼装大战2-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/427358_logo2_b9e9.jpg",
-   "download": 205,
+   "download": 212,
    "subscribe": 0,
    "star": "6",
    "comment_count": 0,
-   "fastplay_hot": 193,
+   "fastplay_hot": 198,
    "kind": "策略",
    "event": "",
    "tags": [
@@ -941,7 +941,7 @@
    ],
    "link": "https://a.4399.cn/game-id-427358.html",
    "boards": {
-    "new": 179
+    "new": 185
    },
    "offboard": false
   },
@@ -956,11 +956,11 @@
    "game": "我的影境-影之刃零像素3D版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/427305_logo2_a0d1.jpg",
-   "download": 777,
+   "download": 784,
    "subscribe": 0,
    "star": "7",
    "comment_count": 3,
-   "fastplay_hot": 720,
+   "fastplay_hot": 724,
    "kind": "动作",
    "event": "",
    "tags": [
@@ -970,7 +970,7 @@
    ],
    "link": "https://a.4399.cn/game-id-427305.html",
    "boards": {
-    "new": 190
+    "new": 166
    },
    "offboard": false
   },
@@ -985,11 +985,11 @@
    "game": "奶龙非凡之爱-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/427217_logo2_5663.jpg",
-   "download": 119,
+   "download": 120,
    "subscribe": 0,
    "star": null,
    "comment_count": 0,
-   "fastplay_hot": 112,
+   "fastplay_hot": 113,
    "kind": "休闲娱乐",
    "event": "",
    "tags": [
@@ -1050,11 +1050,11 @@
    "game": "炒股钓鱼佬-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/427110_logo2_a907.jpg",
-   "download": 674,
+   "download": 687,
    "subscribe": 0,
    "star": "6",
    "comment_count": 4,
-   "fastplay_hot": 651,
+   "fastplay_hot": 664,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -1064,7 +1064,7 @@
    ],
    "link": "https://a.4399.cn/game-id-427110.html",
    "boards": {
-    "new": 163
+    "new": 177
    },
    "offboard": false
   },
@@ -1079,11 +1079,11 @@
    "game": "迷你世界格斗-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/426501_logo2_8503.jpg",
-   "download": 311,
+   "download": 312,
    "subscribe": 0,
    "star": null,
    "comment_count": 0,
-   "fastplay_hot": 294,
+   "fastplay_hot": 295,
    "kind": "动作游戏",
    "event": "",
    "tags": [
@@ -1144,11 +1144,11 @@
    "game": "赛博斗蛐蛐-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/429451_logo2_1f51.jpg",
-   "download": 252,
+   "download": 253,
    "subscribe": 0,
    "star": null,
    "comment_count": 0,
-   "fastplay_hot": 236,
+   "fastplay_hot": 237,
    "kind": "策略游戏",
    "event": "",
    "tags": [
@@ -1198,12 +1198,12 @@
    "game": "三角洲钓鱼模拟器-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/429597_logo2_be4c.jpg",
-   "download": 429,
+   "download": 430,
    "subscribe": 0,
-   "star": "6",
+   "star": null,
    "comment_count": 0,
-   "fastplay_hot": 411,
-   "kind": "休闲",
+   "fastplay_hot": 412,
+   "kind": "休闲娱乐",
    "event": "",
    "tags": [
     "休闲",
@@ -1211,10 +1211,8 @@
     "解压"
    ],
    "link": "https://a.4399.cn/game-id-429597.html",
-   "boards": {
-    "new": 150
-   },
-   "offboard": false
+   "boards": {},
+   "offboard": true
   },
   {
    "name": "开山海:对阵篇",
@@ -1227,11 +1225,11 @@
    "game": "开山海:对阵篇-自走棋增量",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/429705_logo2_c9c7.jpg",
-   "download": 496,
+   "download": 517,
    "subscribe": 0,
    "star": "7",
    "comment_count": 0,
-   "fastplay_hot": 466,
+   "fastplay_hot": 487,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -1241,7 +1239,7 @@
    ],
    "link": "https://a.4399.cn/game-id-429705.html",
    "boards": {
-    "new": 95
+    "new": 87
    },
    "offboard": false
   },
@@ -1256,11 +1254,11 @@
    "game": "手机QQ2010:诺基亚里的秘密",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/429790_logo2_3083.jpg",
-   "download": 39,
+   "download": 40,
    "subscribe": 0,
    "star": null,
    "comment_count": 0,
-   "fastplay_hot": 39,
+   "fastplay_hot": 40,
    "kind": "休闲娱乐",
    "event": "",
    "tags": [
@@ -1294,11 +1292,11 @@
    "game": "怕踢中学:末日防线-阿衰同人",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/429821_logo2_bc63.jpg",
-   "download": 100,
+   "download": 103,
    "subscribe": 0,
    "star": null,
    "comment_count": 0,
-   "fastplay_hot": 97,
+   "fastplay_hot": 98,
    "kind": "策略游戏",
    "event": "",
    "tags": [
@@ -1348,11 +1346,11 @@
    "game": "孤岛浮城-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/429891_logo2_ed5f.jpg",
-   "download": 129,
+   "download": 131,
    "subscribe": 0,
    "star": null,
    "comment_count": 0,
-   "fastplay_hot": 124,
+   "fastplay_hot": 126,
    "kind": "冒险游戏",
    "event": "",
    "tags": [
@@ -1375,11 +1373,11 @@
    "game": "刘晓艳行动-帮你背单词",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/429928_logo2_5db5.jpg",
-   "download": 1534,
+   "download": 1548,
    "subscribe": 0,
    "star": "7",
    "comment_count": 3,
-   "fastplay_hot": 1378,
+   "fastplay_hot": 1389,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -1389,7 +1387,7 @@
    ],
    "link": "https://a.4399.cn/game-id-429928.html",
    "boards": {
-    "new": 92
+    "new": 100
    },
    "offboard": false
   },
@@ -1404,11 +1402,11 @@
    "game": "影刃单机版-挑战沐小葵",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/429898_logo2_4cba.jpg",
-   "download": 688,
+   "download": 693,
    "subscribe": 0,
    "star": "7",
    "comment_count": 0,
-   "fastplay_hot": 629,
+   "fastplay_hot": 634,
    "kind": "动作",
    "event": "",
    "tags": [
@@ -1418,7 +1416,7 @@
    ],
    "link": "https://a.4399.cn/game-id-429898.html",
    "boards": {
-    "new": 116
+    "new": 131
    },
    "offboard": false
   },
@@ -1455,11 +1453,11 @@
    "game": "乌鲁鲁堵桥-航天堵桥模拟器",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/430177_logo2_46f3.jpg",
-   "download": 22227,
+   "download": 22951,
    "subscribe": 0,
    "star": 6.5,
    "comment_count": 12,
-   "fastplay_hot": 21983,
+   "fastplay_hot": 22695,
    "kind": "射击",
    "event": "",
    "tags": [
@@ -1469,8 +1467,8 @@
    ],
    "link": "https://a.4399.cn/game-id-430177.html",
    "boards": {
-    "new": 6,
-    "hot": 35,
+    "new": 9,
+    "hot": 33,
     "all": 85
    },
    "offboard": false
@@ -1486,12 +1484,12 @@
    "game": "灭霸的爸爸灭建国-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/430189_logo2_ce2b.jpg",
-   "download": 654,
+   "download": 658,
    "subscribe": 0,
-   "star": "6",
+   "star": null,
    "comment_count": 0,
-   "fastplay_hot": 638,
-   "kind": "休闲",
+   "fastplay_hot": 642,
+   "kind": "休闲娱乐",
    "event": "",
    "tags": [
     "休闲",
@@ -1499,10 +1497,8 @@
     "点击"
    ],
    "link": "https://a.4399.cn/game-id-430189.html",
-   "boards": {
-    "new": 125
-   },
-   "offboard": false
+   "boards": {},
+   "offboard": true
   },
   {
    "name": "植物大战僵尸修仙版",
@@ -1526,12 +1522,12 @@
    "game": "武汉城市模拟器-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/430474_logo2_181f.jpg",
-   "download": 58,
+   "download": 62,
    "subscribe": 0,
-   "star": null,
+   "star": "6",
    "comment_count": 0,
-   "fastplay_hot": 55,
-   "kind": "休闲娱乐",
+   "fastplay_hot": 59,
+   "kind": "休闲",
    "event": "",
    "tags": [
     "模拟器",
@@ -1539,8 +1535,10 @@
     "休闲"
    ],
    "link": "https://a.4399.cn/game-id-430474.html",
-   "boards": {},
-   "offboard": true
+   "boards": {
+    "new": 195
+   },
+   "offboard": false
   },
   {
    "name": "魔药工坊",
@@ -1607,11 +1605,11 @@
    "game": "愚公移山-从一把破铲开始",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/430324_logo2_4522.jpg",
-   "download": 287,
+   "download": 303,
    "subscribe": 0,
    "star": "6",
    "comment_count": 0,
-   "fastplay_hot": 283,
+   "fastplay_hot": 297,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -1621,7 +1619,7 @@
    ],
    "link": "https://a.4399.cn/game-id-430324.html",
    "boards": {
-    "new": 101
+    "new": 96
    },
    "offboard": false
   },
@@ -1636,11 +1634,11 @@
    "game": "三角洲卡包盲盒-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/430334_logo2_3fe5.jpg",
-   "download": 186,
+   "download": 193,
    "subscribe": 0,
    "star": "6",
    "comment_count": 1,
-   "fastplay_hot": 179,
+   "fastplay_hot": 184,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -1650,7 +1648,7 @@
    ],
    "link": "https://a.4399.cn/game-id-430334.html",
    "boards": {
-    "new": 149
+    "new": 151
    },
    "offboard": false
   },
@@ -1703,11 +1701,11 @@
    "game": "翻倍召唤师-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/430523_logo2_3577.jpg",
-   "download": 78,
+   "download": 84,
    "subscribe": 0,
    "star": "6",
    "comment_count": 0,
-   "fastplay_hot": 76,
+   "fastplay_hot": 82,
    "kind": "策略",
    "event": "",
    "tags": [
@@ -1717,7 +1715,7 @@
    ],
    "link": "https://a.4399.cn/game-id-430523.html",
    "boards": {
-    "new": 193
+    "new": 149
    },
    "offboard": false
   },
@@ -1732,11 +1730,11 @@
    "game": "不烧心烧烤-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/430546_logo2_4b89.jpg",
-   "download": 305,
+   "download": 312,
    "subscribe": 0,
    "star": "6",
    "comment_count": 0,
-   "fastplay_hot": 292,
+   "fastplay_hot": 299,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -1746,7 +1744,7 @@
    ],
    "link": "https://a.4399.cn/game-id-430546.html",
    "boards": {
-    "new": 121
+    "new": 134
    },
    "offboard": false
   },
@@ -1761,11 +1759,11 @@
    "game": "蛋仔捏捏捏-脆皮捏模拟器",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/430595_logo2_2593.jpg",
-   "download": 587,
+   "download": 603,
    "subscribe": 0,
    "star": "6",
    "comment_count": 0,
-   "fastplay_hot": 571,
+   "fastplay_hot": 587,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -1775,7 +1773,7 @@
    ],
    "link": "https://a.4399.cn/game-id-430595.html",
    "boards": {
-    "new": 77
+    "new": 106
    },
    "offboard": false
   },
@@ -1790,11 +1788,11 @@
    "game": "罪恶都市咕咕嘎嘎版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/430944_logo2_8844.jpg",
-   "download": 25,
+   "download": 26,
    "subscribe": 0,
    "star": null,
    "comment_count": 0,
-   "fastplay_hot": 25,
+   "fastplay_hot": 26,
    "kind": "休闲娱乐",
    "event": "",
    "tags": [
@@ -1817,11 +1815,11 @@
    "game": "完蛋!我被考研名师包围了!-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/431030_logo2_6fff.jpg",
-   "download": 5,
+   "download": 6,
    "subscribe": 0,
    "star": null,
    "comment_count": 0,
-   "fastplay_hot": 5,
+   "fastplay_hot": 6,
    "kind": "休闲娱乐",
    "event": "",
    "tags": [
@@ -1871,12 +1869,12 @@
    "game": "削一吨土豆-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/430968_logo2_02a2.jpg",
-   "download": 63,
+   "download": 66,
    "subscribe": 0,
-   "star": null,
+   "star": "6",
    "comment_count": 0,
-   "fastplay_hot": 61,
-   "kind": "休闲娱乐",
+   "fastplay_hot": 63,
+   "kind": "休闲",
    "event": "",
    "tags": [
     "休闲",
@@ -1884,8 +1882,10 @@
     "解压"
    ],
    "link": "https://a.4399.cn/game-id-430968.html",
-   "boards": {},
-   "offboard": true
+   "boards": {
+    "new": 186
+   },
+   "offboard": false
   },
   {
    "name": "霜线零区",
@@ -1920,11 +1920,11 @@
    "game": "小跳蛙勇往直前-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/430898_logo2_9811.jpg",
-   "download": 33,
+   "download": 34,
    "subscribe": 0,
    "star": null,
    "comment_count": 0,
-   "fastplay_hot": 31,
+   "fastplay_hot": 32,
    "kind": "敏捷游戏",
    "event": "",
    "tags": [
@@ -1974,11 +1974,11 @@
    "game": "塔防兵工厂-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/430622_logo2_2534.jpg",
-   "download": 203,
+   "download": 212,
    "subscribe": 0,
    "star": "6",
    "comment_count": 1,
-   "fastplay_hot": 195,
+   "fastplay_hot": 204,
    "kind": "策略",
    "event": "",
    "tags": [
@@ -1988,7 +1988,7 @@
    ],
    "link": "https://a.4399.cn/game-id-430622.html",
    "boards": {
-    "new": 152
+    "new": 141
    },
    "offboard": false
   },
@@ -2025,11 +2025,11 @@
    "game": "无限跃迁之火力无限-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/431216_logo2_8f99.jpg",
-   "download": 176,
+   "download": 183,
    "subscribe": 0,
    "star": "6",
    "comment_count": 0,
-   "fastplay_hot": 169,
+   "fastplay_hot": 176,
    "kind": "敏捷",
    "event": "",
    "tags": [
@@ -2039,7 +2039,7 @@
    ],
    "link": "https://a.4399.cn/game-id-431216.html",
    "boards": {
-    "new": 128
+    "new": 143
    },
    "offboard": false
   },
@@ -2054,11 +2054,11 @@
    "game": "狱门疆之旅:肉鸽回战",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/431230_logo2_fc41.jpg",
-   "download": 129,
+   "download": 138,
    "subscribe": 0,
    "star": "6",
    "comment_count": 0,
-   "fastplay_hot": 128,
+   "fastplay_hot": 137,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -2083,11 +2083,11 @@
    "game": "假面激斗-2D横版格斗",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/431283_logo2_82a1.jpg",
-   "download": 334,
+   "download": 373,
    "subscribe": 0,
    "star": "6",
    "comment_count": 0,
-   "fastplay_hot": 322,
+   "fastplay_hot": 355,
    "kind": "动作",
    "event": "",
    "tags": [
@@ -2097,7 +2097,7 @@
    ],
    "link": "https://a.4399.cn/game-id-431283.html",
    "boards": {
-    "new": 47
+    "new": 40
    },
    "offboard": false
   },
@@ -2139,11 +2139,11 @@
    "game": "末班电梯-像素搜打撤",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/431243_logo2_e1ef.jpg",
-   "download": 25,
+   "download": 26,
    "subscribe": 0,
    "star": null,
    "comment_count": 0,
-   "fastplay_hot": 24,
+   "fastplay_hot": 25,
    "kind": "射击游戏",
    "event": "",
    "tags": [
@@ -2177,11 +2177,11 @@
    "game": "日漫路人模拟器-同人自制",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/431440_logo2_0b8e.jpg",
-   "download": 63,
+   "download": 67,
    "subscribe": 0,
    "star": "7",
    "comment_count": 0,
-   "fastplay_hot": 63,
+   "fastplay_hot": 67,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -2191,7 +2191,7 @@
    ],
    "link": "https://a.4399.cn/game-id-431440.html",
    "boards": {
-    "erci": 153
+    "erci": 151
    },
    "offboard": false
   },
@@ -2206,11 +2206,11 @@
    "game": "特技飞行员模拟器-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/431849_logo2_634b.jpg",
-   "download": 226,
+   "download": 234,
    "subscribe": 0,
    "star": "6",
    "comment_count": 0,
-   "fastplay_hot": 222,
+   "fastplay_hot": 230,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -2220,7 +2220,7 @@
    ],
    "link": "https://a.4399.cn/game-id-431849.html",
    "boards": {
-    "new": 104
+    "new": 121
    },
    "offboard": false
   },
@@ -2235,11 +2235,11 @@
    "game": "城市与地铁-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/431788_logo2_4280.jpg",
-   "download": 86,
+   "download": 100,
    "subscribe": 0,
    "star": "6",
    "comment_count": 1,
-   "fastplay_hot": 82,
+   "fastplay_hot": 96,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -2249,7 +2249,7 @@
    ],
    "link": "https://a.4399.cn/game-id-431788.html",
    "boards": {
-    "new": 96
+    "new": 108
    },
    "offboard": false
   },
@@ -2264,11 +2264,11 @@
    "game": "山海Bonk-山海经幸存者",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/431787_logo2_99f6.jpg",
-   "download": 73,
+   "download": 79,
    "subscribe": 0,
    "star": "6",
    "comment_count": 0,
-   "fastplay_hot": 70,
+   "fastplay_hot": 76,
    "kind": "策略",
    "event": "",
    "tags": [
@@ -2278,7 +2278,7 @@
    ],
    "link": "https://a.4399.cn/game-id-431787.html",
    "boards": {
-    "new": 120
+    "new": 104
    },
    "offboard": false
   },
@@ -2293,12 +2293,12 @@
    "game": "徒步探险模拟器-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/431633_logo2_e0a4.jpg",
-   "download": 113,
+   "download": 117,
    "subscribe": 0,
-   "star": "6",
+   "star": null,
    "comment_count": 0,
-   "fastplay_hot": 111,
-   "kind": "休闲",
+   "fastplay_hot": 115,
+   "kind": "休闲娱乐",
    "event": "",
    "tags": [
     "休闲",
@@ -2306,10 +2306,8 @@
     "探险"
    ],
    "link": "https://a.4399.cn/game-id-431633.html",
-   "boards": {
-    "new": 110
-   },
-   "offboard": false
+   "boards": {},
+   "offboard": true
   },
   {
    "name": "小鸟木场",
@@ -2322,11 +2320,11 @@
    "game": "小鸟木场-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/431567_logo2_dfd7.jpg",
-   "download": 30,
+   "download": 32,
    "subscribe": 0,
    "star": "6",
    "comment_count": 0,
-   "fastplay_hot": 29,
+   "fastplay_hot": 31,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -2336,7 +2334,7 @@
    ],
    "link": "https://a.4399.cn/game-id-431567.html",
    "boards": {
-    "new": 168
+    "new": 188
    },
    "offboard": false
   },
@@ -2351,11 +2349,11 @@
    "game": "怪奇烧烤摊-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/431556_logo2_2a23.jpg",
-   "download": 56,
+   "download": 59,
    "subscribe": 0,
    "star": "6",
    "comment_count": 0,
-   "fastplay_hot": 54,
+   "fastplay_hot": 57,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -2365,7 +2363,7 @@
    ],
    "link": "https://a.4399.cn/game-id-431556.html",
    "boards": {
-    "new": 138
+    "new": 189
    },
    "offboard": false
   },
@@ -2380,11 +2378,11 @@
    "game": "并夕夕砍一刀模拟器-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/431566_logo2_2ef4.jpg",
-   "download": 278,
+   "download": 298,
    "subscribe": 0,
    "star": "6",
-   "comment_count": 0,
-   "fastplay_hot": 274,
+   "comment_count": 1,
+   "fastplay_hot": 291,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -2394,7 +2392,7 @@
    ],
    "link": "https://a.4399.cn/game-id-431566.html",
    "boards": {
-    "new": 79
+    "new": 75
    },
    "offboard": false
   },
@@ -2436,11 +2434,11 @@
    "game": "上帝模拟器-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/431374_logo2_d771.jpg",
-   "download": 239,
+   "download": 265,
    "subscribe": 0,
    "star": "6",
    "comment_count": 0,
-   "fastplay_hot": 234,
+   "fastplay_hot": 260,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -2450,7 +2448,7 @@
    ],
    "link": "https://a.4399.cn/game-id-431374.html",
    "boards": {
-    "new": 74
+    "new": 69
    },
    "offboard": false
   },
@@ -2492,11 +2490,11 @@
    "game": "新宿之乱-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/432067_logo2_15e5.jpg",
-   "download": 312,
+   "download": 340,
    "subscribe": 0,
    "star": "6",
    "comment_count": 0,
-   "fastplay_hot": 303,
+   "fastplay_hot": 332,
    "kind": "动作",
    "event": "",
    "tags": [
@@ -2506,7 +2504,7 @@
    ],
    "link": "https://a.4399.cn/game-id-432067.html",
    "boards": {
-    "new": 45
+    "new": 65
    },
    "offboard": false
   },
@@ -2521,11 +2519,11 @@
    "game": "夜跑惊魂:雾岭逃生-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/432198_logo2_d037.jpg",
-   "download": 21,
+   "download": 23,
    "subscribe": 0,
    "star": "6",
    "comment_count": 0,
-   "fastplay_hot": 18,
+   "fastplay_hot": 20,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -2535,7 +2533,7 @@
    ],
    "link": "https://a.4399.cn/game-id-432198.html",
    "boards": {
-    "new": 135
+    "new": 167
    },
    "offboard": false
   },
@@ -2550,11 +2548,11 @@
    "game": "酒鬼女神的长竹节-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/432194_logo2_9281.jpg",
-   "download": 727,
+   "download": 822,
    "subscribe": 0,
    "star": "6",
    "comment_count": 2,
-   "fastplay_hot": 707,
+   "fastplay_hot": 800,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -2564,8 +2562,8 @@
    ],
    "link": "https://a.4399.cn/game-id-432194.html",
    "boards": {
-    "new": 15,
-    "hot": 216
+    "new": 17,
+    "hot": 230
    },
    "offboard": false
   },
@@ -2580,11 +2578,11 @@
    "game": "禁咒之上-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/432266_logo2_6ba0.jpg",
-   "download": 34,
+   "download": 39,
    "subscribe": 0,
    "star": "6",
    "comment_count": 0,
-   "fastplay_hot": 33,
+   "fastplay_hot": 38,
    "kind": "冒险",
    "event": "",
    "tags": [
@@ -2594,7 +2592,7 @@
    ],
    "link": "https://a.4399.cn/game-id-432266.html",
    "boards": {
-    "new": 134
+    "new": 127
    },
    "offboard": false
   },
@@ -2609,21 +2607,23 @@
    "game": "最佳死亡音效模拟器-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/432434_logo2_4828.jpg",
-   "download": 2,
+   "download": 3,
    "subscribe": 0,
-   "star": null,
+   "star": "6",
    "comment_count": 0,
-   "fastplay_hot": 2,
-   "kind": "射击游戏",
-   "event": "",
+   "fastplay_hot": 3,
+   "kind": "射击",
+   "event": "10:00试玩上线",
    "tags": [
     "射击",
     "像素",
     "3D"
    ],
    "link": "https://a.4399.cn/game-id-432434.html",
-   "boards": {},
-   "offboard": true
+   "boards": {
+    "new": 128
+   },
+   "offboard": false
   },
   {
    "name": "夜班电梯:槐安公寓",
@@ -2636,21 +2636,23 @@
    "game": "夜班电梯:槐安公寓-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/432416_logo2_1639.jpg",
-   "download": 0,
+   "download": 3,
    "subscribe": 0,
-   "star": null,
+   "star": "7",
    "comment_count": 0,
-   "fastplay_hot": 0,
-   "kind": "冒险游戏",
-   "event": "",
+   "fastplay_hot": 2,
+   "kind": "冒险",
+   "event": "09:00试玩上线",
    "tags": [
     "逃脱",
     "惊悚",
     "冒险"
    ],
    "link": "https://a.4399.cn/game-id-432416.html",
-   "boards": {},
-   "offboard": true
+   "boards": {
+    "new": 148
+   },
+   "offboard": false
   },
   {
    "name": "鼠鼠模拟器",
@@ -2663,11 +2665,11 @@
    "game": "鼠鼠模拟器-航天基地地图",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/432313_logo2_9481.jpg",
-   "download": 1370,
+   "download": 1633,
    "subscribe": 0,
    "star": "6",
    "comment_count": 5,
-   "fastplay_hot": 1330,
+   "fastplay_hot": 1589,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -2677,8 +2679,8 @@
    ],
    "link": "https://a.4399.cn/game-id-432313.html",
    "boards": {
-    "new": 9,
-    "hot": 146
+    "new": 13,
+    "hot": 138
    },
    "offboard": false
   },
@@ -2693,11 +2695,11 @@
    "game": "咒术回战:投喂虎杖-玩家自制版",
    "candidates": [],
    "icon": "https://fs.img4399.com/ma/432303_logo2_702d.jpg",
-   "download": 77,
+   "download": 86,
    "subscribe": 0,
    "star": "6",
    "comment_count": 1,
-   "fastplay_hot": 74,
+   "fastplay_hot": 82,
    "kind": "休闲",
    "event": "",
    "tags": [
@@ -2707,7 +2709,94 @@
    ],
    "link": "https://a.4399.cn/game-id-432303.html",
    "boards": {
-    "new": 57
+    "new": 103
+   },
+   "offboard": false
+  },
+  {
+   "name": "外卖夜单",
+   "note": "邮箱：hanmin_0101@126.com｜辛苦联系商务沟通授权",
+   "up": "",
+   "blocked": "",
+   "extra": "邮箱：hanmin_0101@126.com｜辛苦联系商务沟通授权",
+   "matched": true,
+   "gid": "432508",
+   "game": "外卖夜单",
+   "candidates": [],
+   "icon": "https://fs.img4399.com/ma/432508_logo2_2d5d.jpg",
+   "download": 20,
+   "subscribe": 0,
+   "star": "7",
+   "comment_count": 0,
+   "fastplay_hot": 18,
+   "kind": "休闲",
+   "event": "17:00试玩上线",
+   "tags": [
+    "休闲",
+    "点击",
+    "逃脱"
+   ],
+   "link": "https://a.4399.cn/game-id-432508.html",
+   "boards": {
+    "new": 64
+   },
+   "offboard": false
+  },
+  {
+   "name": "桌面战争",
+   "note": "B站：爱编程的王跃然｜已屏蔽 上海地区",
+   "up": "爱编程的王跃然",
+   "blocked": "已屏蔽 上海地区",
+   "extra": "",
+   "matched": true,
+   "gid": "432533",
+   "game": "桌面战争-三角洲同人版",
+   "candidates": [],
+   "icon": "https://fs.img4399.com/ma/432533_logo2_9b0e.jpg",
+   "download": 11,
+   "subscribe": 0,
+   "star": "7",
+   "comment_count": 0,
+   "fastplay_hot": 11,
+   "kind": "射击",
+   "event": "16:00试玩上线",
+   "tags": [
+    "射击",
+    "竞技",
+    "像素"
+   ],
+   "link": "https://a.4399.cn/game-id-432533.html",
+   "boards": {
+    "new": 71
+   },
+   "offboard": false
+  },
+  {
+   "name": "瞬狙行动:搜打撤",
+   "note": "B站：魔魔园｜已屏蔽 上海、黑龙江｜商业合作wx(备注来意)：a1111155555c",
+   "up": "魔魔园",
+   "blocked": "已屏蔽 上海、黑龙江",
+   "extra": "商业合作wx(备注来意)：a1111155555c",
+   "matched": true,
+   "gid": "432519",
+   "game": "瞬狙行动:搜打撤-玩家自制版",
+   "candidates": [],
+   "icon": "https://fs.img4399.com/ma/432519_logo2_f82a.jpg",
+   "download": 5,
+   "subscribe": 0,
+   "star": "7",
+   "comment_count": 0,
+   "fastplay_hot": 4,
+   "kind": "射击",
+   "event": "16:00试玩上线",
+   "tags": [
+    "搜打撤",
+    "3D",
+    "休闲"
+   ],
+   "link": "https://a.4399.cn/game-id-432519.html",
+   "boards": {
+    "new": 129
    },
    "offboard": false
   }
